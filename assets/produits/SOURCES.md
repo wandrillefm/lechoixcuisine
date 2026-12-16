@@ -1,0 +1,63 @@
+# Sources des visuels produits
+
+Vérification : 16 décembre 2026.
+
+Les visuels ci-dessous sont des packshots fabricants du modèle exact, téléchargés localement et optimisés en WebP. Quand le CDN officiel bloquait le téléchargement direct ou n'exposait pas d'image produit, le même visuel fabricant hébergé par un revendeur a été utilisé ; c'est indiqué. Aucune image Amazon, aucun watermark. Ces visuels devront être remplacés ou confirmés via les flux affiliés officiels (Amazon Partenaires, Awin, programmes marques) une fois les programmes acceptés, afin de couvrir les droits d'utilisation.
+
+## Espresso broyeur
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| De'Longhi Magnifica Evo ECAM292.81.B EX:1 | https://www.delonghi.com/fr-fr/p/magnifica-evo-expresso-broyeur-automatique-magnifica-evo-ecam292.81.b-ex1/ECAM292.81.B+EX%3A1.html | https://dam.delonghi.com/902x902/assets/317005 | delonghi-magnifica-evo-ecam292-81-b.webp |
+| Philips Série 3300 LatteGo EP3347/90 | https://www.philips.fr/c-p/EP3347_90/- | https://us.home-appliances.philips/cdn/shop/files/3347_90_SideImage2_1500x1500_04fb4189-dc76-4828-8d77-2faaf8c1f642.jpg?v=1729183253&width=600 | philips-3300-lattego-ep3347-90.webp |
+| De'Longhi Dinamica Plus ECAM380.85.SB | https://www.delonghi.com/fr-fr/p/dinamica-plus-expresso-broyeur-automatique-dinamica-plus-ecam380.85.sb/ECAM380.85.SB.html?pid=0132215485 | https://dam.delonghi.com/902x902/assets/278720 | delonghi-dinamica-plus-ecam380-85-sb.webp |
+| Philips Série 5400 LatteGo EP5447/90 | https://www.philips.fr/c-p/EP5447_90 | https://cdn.auchan.fr/media/99e29464-9488-4393-a3e5-85ab3bc0b57f_0x0/B2CD/?width=2048&height=2048&fit=pad (visuel fabricant via Auchan ; boutique Philips FR indisponible au 16/12/2026, modèle vendu en enseignes FR) | philips-5400-lattego-ep5447-90.webp |
+| JURA E8 Piano White (ED) 15747 | http://fr.jura.com/fr/produits-usage-prive/machine-automatique-a-cafe/comparison?product=e8-piano-white-ed-15747&catalog=/fr/produits-usage-prive/machine-automatique-a-cafe | https://api.jura.com/media/global/images/home-products/e-line-2025/e8-ed-piano-white/e8_ed_pianowhite_packshot.jpg?cb=361271 | jura-e8-piano-white-ed-15747.webp |
+
+## Robots pâtissiers
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| KitchenAid Artisan 5KSM175PSEER | https://www.kitchenaid.fr/robots-patissiers/midi/859701501010/robot-patissier-a-tete-inclinable-47-l-artisan-avec-accessoires-5ksm175-rouge-empire | https://media.cdn.kaufland.de/product-images/original/8faefdf0a18736873ffaafb9461f75d3.jpg (visuel fabricant via revendeur, CDN Whirlpool en 403) | kitchenaid-artisan-5ksm175pseer.webp |
+| KitchenAid Heavy Duty 5KSM70JPXEWH | https://www.kitchenaid.fr/robots-patissiers/grands/859711689600/robot-patissier-a-bol-relevable-66-l-heavy-duty-5ksm70jpx-blanc | https://beytech.com.lb/wp-content/uploads/2024/07/5KSM70JPXEWH-4.jpg (visuel fabricant via revendeur) | kitchenaid-heavy-duty-5ksm70jpxewh.webp |
+| Kenwood Titanium Chef Baker KVC85.009SI | https://www.kenwoodworld.com/fr-fr/p/titanium-chef-baker-titanium-chef-baker-silver-kvc85.009si/KVC85.009SI.html | https://dam.delonghi.com/902x902/assets/214476 | kenwood-titanium-chef-baker-kvc85-009si.webp |
+| Kenwood Titanium Chef Baker XL KVL85.124SI | https://www.kenwoodworld.com/fr-fr/p/titanium-chef-baker-titanium-chef-baker-xl-silver-kvl85.124si/KVL85.124SI.html | https://dam.delonghi.com/902x902/assets/214477 | kenwood-titanium-chef-baker-xl-kvl85-124si.webp |
+| Smeg SMF02CREU | https://www.smeg.com/fr/actualites/robot-sur-socle-smf.html ; fiche technique https://pi-exchange.smeg.it/catalog/SMF02RDEU/fr-FR | https://media.carrefour.fr/media/referential/media/784f655b71ea48f9b6f13afa78bcf84c/p_1500x1500/8017709269135_2.jpg (visuel fabricant via Carrefour) | smeg-smf02creu.webp |
+
+Remplacements : KitchenAid 5KSM185 plus au catalogue officiel FR → 5KSM175PS ; Kenwood KVL85.009SI en rupture → KVL85.124SI.
+
+## Robots cuiseurs
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Moulinex Companion XL HF807E10 | https://www.moulinex.fr/boutique-accessoires/cuisson-electrique/robot-culinaire/companion-xl-1550w-blanc-et-silver/csp/8010001266 | https://twicpics.moulinex.fr/https://dam.groupeseb.com/m/649b414057718a6/Digital-MOULINEX_HF807_Visual2.png?timestamp=20260921163905 | moulinex-companion-xl-hf807e10.webp |
+| Magimix Cook Expert Noir 18903 | https://www.magimix.fr/products/cook-expert-noir-1?variant=54207912280391 | https://www.magimix.fr/cdn/shop/files/magimix_prod_18903_face_01.jpg?v=1788271379&width=800 | magimix-cook-expert-noir-18903.webp |
+| Kenwood CookEasy+ Premium CCL50.B9CP | https://www.kenwoodworld.com/fr-fr/p/robots-multifonctionrobots-multifonction-cuiseurs-cookeasy-premium-ccl50.b9cp/CCL50.B9CP.html?pid=FR0W20610017 | https://dam.delonghi.com/902x902/assets/209301 | kenwood-cookeasy-plus-premium-ccl50-b9cp.webp |
+| Bosch Cookit MCC9555FWC | https://www.bosch-home.fr/fr/product/robot-cuiseur-multifonction/cookit/MCC9555FWC | https://media3.bsh-group.com/Product_Shots/5120x/16206957_Bosch-Cookit-FR-Hero02_display_left_1600x900.webp | bosch-cookit-mcc9555fwc.webp |
+| Vorwerk Thermomix TM7 | https://www.vorwerk.com/fr/fr/c/vorwerk/produits/thermomix/thermomix-tm7.html?Source=CCTMB | https://media.vorwerk.com/is/image/vorwerk/FR-eshop-thermomix-tm7-3:1x1?wid=700&hei=700&tmst=1771861153897 | vorwerk-thermomix-tm7.webp |
+
+Remplacements : Kenwood kCook Multi Smart écarté (app en désactivation, plus de vente FR) → CookEasy+ Premium ; Cecotec Mambo écarté (pas de source officielle FR fiable) → Thermomix TM7 (vente directe, Cookidoo payant). Bosch Cookit signalé en fin de série par Bosch ; stock Kenwood faible au 16/12/2026.
+
+## Air fryers XL
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Ninja DualZone MAX DZ400EU | https://www.sharkninja.fr/air-fryer-ninja-dualzone-9.5l-6-en-1-gris/DZ400EU.html | https://assets.sharkninja.com/image/upload/dpr_1.0%2Cf_auto%2Cq_60/v1/Germany/PDP%20Images/Ninja/DZ400EU/Image/DZ400UKEU_DK_02?_i=AH | ninja-dualzone-max-dz400eu.webp |
+| Ninja Foodi FlexDrawer AF500EU | https://www.sharkninja.fr/air-fryer-ninja-foodi-flex-10.4l-7-en-1-noir/AF500EU.html | https://res.cloudinary.com/sharkninja/image/upload/v1690878007/Italy/Ninja/Products/AF500EU/AF500EU_IT_01.jpg | ninja-foodi-flexdrawer-af500eu.webp |
+| Philips Airfryer Série 3000 XL NA332/00 | https://www.home-appliances.philips/fr/fr/p/NA332_00 | https://media.connexion.fr/img3/800/701/800-8720389034503_h_f_l_3.jpg (packshot exact via revendeur, image Philips en 403) | philips-airfryer-serie-3000-na332-00.webp |
+| Cosori Dual Blaze TwinFry CAF-TF101S | https://cosori.co.uk/products/cosori-dual-blaze-twinfry-10l-smart-air-fryer | https://cosori.co.uk/cdn/shop/files/B0DG8FRFXW.MAIN_0d758712-6577-4d1e-9952-68a66967724f.jpg?v=1780975409&width=1500 | cosori-dual-blaze-twinfry-caf-tf101s.webp |
+| Moulinex Easy Fry Dual XXL EZ942HF0 | https://www.moulinex.fr/boutique-accessoires/cuisson-electrique/friteuse-sans-huile/easy-fry-dual-xxl-11l-2-tiroirs-cuisson-synchronisee-jusqua-10-personnes/csp/1510002645 | https://www.electrodepot.fr/media/catalog/product/P10003325.jpg (packshot exact via revendeur) | moulinex-easy-fry-dual-xxl-ez942hf0.webp |
+
+Remplacement : Ninja AF400EU plus au catalogue officiel FR → DZ400EU (même capacité 9,5 L). Dimensions Ninja officielles probablement celles de l'emballage : valeurs prudentes dans les cartes, à mesurer. Revêtement céramique sans PFAS uniquement allégation Cosori sur version noire.
+
+## Fours à pizza
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Ooni Volt 2 | https://eu.ooni.com/fr/products/ooni-volt-2 | https://eu.ooni.com/cdn/shop/files/Volt_2_Front_Facing.jpg?v=1758877090 | ooni-volt-2.webp |
+| Sage Smart Oven Pizzaiolo SPZ820BSS4EEU1 | https://www.sageappliances.com/en-ie/product/bpz820 ; manuel https://assets.sageappliances.com/SPZ820/SPZ820_EU_UG6_I21_FA_WEB.pdf | https://breville-production-aem-assets.s3.us-west-2.amazonaws.com/BPZ820/SPZ820_BSS.png | sage-smart-oven-pizzaiolo-spz820.webp |
+| Ariete Pizza in 4 minuti 909 | https://www.ariete.net/en/product/home-made-pizza-oven-ready-in-4-minutes-red | https://www.ariete.store/media/images/product/main/cache/1200x630/main-78199b72f876ee85394676e9fc57d6b7.jpg | ariete-909-pizza-4-minutes.webp |
+| G3 Ferrari Delizia G10006 | https://www.g3ferrari.net/en/cooking/pizza-ovens/delizia-red/ | https://www.euronics.it/on/demandware.static/-/Sites-catalog_euronics_master/default/dw40f92f1f/hi-res/212009266.jpg (packshot fabricant via revendeur) | g3-ferrari-delizia-g10006.webp |
+| Unold Luigi 68816 | https://unold.de/en/products/pizzaofen-luigi | https://media.cdn.kaufland.de/product-images/original/dbc3d7f1bbea594008ff4d156b0847bc.jpg (packshot fabricant via revendeur) | unold-luigi-68816.webp |
+
+Écarts signalés dans les cartes : Unold 400/450 °C selon fiches ; Ninja Artisan écarté (extérieur uniquement).
