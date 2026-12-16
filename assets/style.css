@@ -222,3 +222,17 @@ html.js .reveal.visible{opacity:1;transform:none}
 .btn.ghost:hover,.btn.ghost:focus-visible{background:var(--dark);color:#fff}
 .search-faq{max-width:980px;margin:0 auto;padding:1rem 0 3rem}
 .search-faq h2{font-size:clamp(1.8rem,3vw,2.5rem)}
+
+
+/* Guide affiliation : fil d'Ariane, tableau de synthèse, pages proches */
+.breadcrumbs{max-width:1120px;margin:0 auto;padding:.8rem 1.25rem 0;font-family:system-ui,sans-serif;font-size:.78rem;color:var(--muted)}
+.breadcrumbs a{color:var(--muted)}
+.compare-wrap{max-width:980px;margin:0 auto 2rem;overflow-x:auto}
+.compare-table{width:100%;border-collapse:collapse;background:#fffdf8;border:1px solid var(--line);font-size:.92rem}
+.compare-table th,.compare-table td{padding:.75rem .85rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.compare-table th{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--clay);background:var(--cream)}
+.related{max-width:980px;margin:0 auto;padding:0 0 3rem}
+.related ul{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;padding:0}
+.related a{display:block;height:100%;padding:1rem;border:1px solid var(--line);background:#fffdf8;color:var(--ink);text-decoration:none}
+.related a:hover{border-color:var(--sage);color:var(--ink)}
+@media(max-width:720px){.related ul{grid-template-columns:1fr}.compare-table{min-width:620px}}
