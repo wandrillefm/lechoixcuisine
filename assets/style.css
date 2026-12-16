@@ -214,3 +214,11 @@ html.js .reveal.visible{opacity:1;transform:none}
   .product-media img{padding:1.25rem}
   .product-body{padding:1.35rem 1.5rem 1.5rem}
 }
+
+
+/* Boutons : le survol ne doit jamais hériter de la couleur des liens texte */
+.btn{transition:background .2s ease,color .2s ease,transform .2s ease}
+.btn:hover,.btn:focus-visible{background:var(--sage);color:#fff;transform:translateY(-1px)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--dark);color:#fff}
+.search-faq{max-width:980px;margin:0 auto;padding:1rem 0 3rem}
+.search-faq h2{font-size:clamp(1.8rem,3vw,2.5rem)}
