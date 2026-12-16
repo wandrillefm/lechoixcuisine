@@ -184,3 +184,14 @@ html.js .reveal.visible{opacity:1;transform:none}
   .product-media{order:1;aspect-ratio:4/3;min-height:0;border-left:0;border-bottom:1px solid var(--line)}
   .product-body{order:2}
 }
+
+/* Placement explicite pour toutes les cartes, y compris la dernière */
+@media(min-width:721px){
+  .product-grid .product{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(150px,.75fr)}
+  .product-grid .product .product-body{grid-column:1;grid-row:1}
+  .product-grid .product .product-media{grid-column:2;grid-row:1}
+  .product-grid .product:last-child:nth-child(odd){grid-template-columns:minmax(0,1.45fr) minmax(220px,.55fr)}
+}
+@media(max-width:720px){
+  .product-grid .product .product-body,.product-grid .product .product-media{grid-column:auto;grid-row:auto}
+}
