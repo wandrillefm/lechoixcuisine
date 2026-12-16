@@ -206,3 +206,11 @@ html.js .reveal.visible{opacity:1;transform:none}
 @media(max-width:720px){
   .product-grid .product .product-media{border-right:0}
 }
+
+/* Un produit par ligne */
+.product-grid{grid-template-columns:1fr;max-width:980px;margin:0 auto}
+@media(min-width:721px){
+  .product-grid .product,.product-grid .product:last-child:nth-child(odd){grid-column:auto;grid-template-columns:minmax(240px,320px) minmax(0,1fr)}
+  .product-media img{padding:1.25rem}
+  .product-body{padding:1.35rem 1.5rem 1.5rem}
+}
