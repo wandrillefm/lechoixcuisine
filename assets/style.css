@@ -88,3 +88,81 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:.5rem}foote
 .featured-grid.five{grid-template-columns:repeat(5,1fr)}
 @media(max-width:1000px){.featured-grid.five{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:720px){.product-grid .product:last-child:nth-child(odd){display:flex}.featured-grid.five{grid-template-columns:1fr}}
+
+/* Échelle plus compacte + transitions sobres */
+:root{--max:1120px}
+body{font-size:16px;line-height:1.55}
+.wrap{padding:0 1.25rem}
+.annonce{font-size:.7rem;padding:.42rem 1rem}
+.masthead{padding:1rem 1.25rem .75rem}
+.logo{font-size:clamp(1.8rem,3.6vw,2.65rem)}
+.bar{padding:.58rem 1.25rem}
+nav.main{gap:1.45rem;font-size:.76rem}
+.hero-photo{min-height:56vh}
+.hero-card{max-width:470px;margin:5vh 0 5vh 5vw;padding:clamp(1.6rem,3vw,2.6rem)}
+h1{font-size:clamp(2.35rem,4.6vw,4rem);margin-bottom:1rem}
+h2{font-size:clamp(1.9rem,3.4vw,3rem);margin-bottom:.9rem}
+h3{font-size:1.25rem}
+.intro{padding:3.6rem 1.25rem 2.6rem}
+.intro-copy{font-size:1.02rem}
+.selection{padding-bottom:3.8rem}
+.shop-grid{gap:1rem}
+.shop-card img{margin-bottom:.75rem}
+.shop-card p{font-size:.92rem}
+.text-card{min-height:240px;padding:1.5rem}
+.story{padding:3.8rem 0}
+.story-grid{gap:3rem}
+.story p{font-size:1rem}
+.criteria{padding:3.8rem 1.25rem}
+.criteria-list article{padding:1.4rem 1.1rem .7rem 0;margin-right:1.1rem}
+.trust{gap:3rem;padding:3rem;margin-bottom:3.8rem}
+.faq{padding-bottom:3.8rem;max-width:820px}
+.page-head{padding:2.6rem 0 1.3rem}
+.lede{font-size:1.08rem}
+section{padding:1.35rem 0}
+.card{padding:1.15rem}
+.band{padding:2rem}
+footer.site{padding:2.8rem 0 1.6rem}
+.foot-logo{font-size:2rem;margin-bottom:2rem}
+.foot{gap:2rem}
+.products{padding:2.4rem 0 .5rem}
+.products-head{margin-bottom:1.4rem}
+.product-grid{grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.product-grid .product:last-child:nth-child(odd){grid-column:auto;display:flex}
+.product-grid .product:last-child:nth-child(odd) .product-media{aspect-ratio:4/3;min-height:0}
+.product-media{aspect-ratio:4/3}
+.product-media img{padding:.85rem}
+.product-body{padding:1.1rem 1.15rem 1.25rem}
+.product h3{font-size:1.45rem;margin-bottom:.5rem}
+.product-verdict{font-size:.97rem}
+.product ul{font-size:.9rem;margin-bottom:.8rem}
+.product li{margin-bottom:.32rem}
+.product-fit{padding:.65rem .8rem;font-size:.9rem}
+.btn{padding:.62rem 1rem;font-size:.78rem}
+.featured-products{padding-bottom:3.8rem}
+.featured-card h3{font-size:1.3rem}
+.featured-card p{font-size:.92rem}
+@media(max-width:1000px){.product-grid{grid-template-columns:repeat(2,1fr)}.product-grid .product:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1.2fr}}
+@media(max-width:720px){body{font-size:16px}.hero-photo{padding:38vh 1rem 1rem}.product-grid{grid-template-columns:1fr}.product-grid .product:last-child:nth-child(odd){display:flex}.trust{padding:2rem 1.25rem}.criteria,.intro{padding-left:1rem;padding-right:1rem}}
+
+/* Animation entre pages : fondu léger, sans effet spectacle */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:page-out .18s ease both}
+::view-transition-new(root){animation:page-in .28s ease both}
+@keyframes page-out{to{opacity:0;transform:translateY(-4px)}}
+@keyframes page-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+html.js main{animation:page-in .32s ease both}
+html.js body.page-leaving main{opacity:0;transform:translateY(-4px);transition:opacity .16s ease,transform .16s ease}
+.shop-card,.product,.featured-card,.card{transition:transform .25s ease,box-shadow .25s ease}
+.shop-card:hover,.product:hover,.featured-card:hover{transform:translateY(-3px)}
+.shop-card img,.product-media img{transition:transform .45s ease}
+.shop-card:hover img,.product:hover .product-media img{transform:scale(1.025)}
+html.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
+html.js .reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  ::view-transition-old(root),::view-transition-new(root),html.js main{animation:none}
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  .shop-card,.product,.featured-card,.card,.shop-card img,.product-media img{transition:none}
+  .shop-card:hover,.product:hover,.featured-card:hover,.shop-card:hover img,.product:hover .product-media img{transform:none}
+}
