@@ -5,3 +5,6 @@ Photos réelles, aucune image générée par IA. Licence Pexels, consultées le 
 - `cuisine-hero.webp` — Lisa Fotios, https://www.pexels.com/photo/photograph-of-a-kitchen-counter-1271940/
 - `robot-patissier.webp` — Pavel Danilyuk, https://www.pexels.com/photo/mixer-on-the-kitchen-counter-6996330/
 - `four-pizza.webp` — Nataliya Vaitkevich, https://www.pexels.com/photo/5792321/
+- `fond-air-fryer.webp` — Lisa Fotios, https://www.pexels.com/photo/modern-kitchen-with-air-fryer-and-toaster-29461935/
+- `fond-espresso.webp` — Seljan Salimova, https://www.pexels.com/photo/stylish-kitchen-counter-with-green-espresso-machine-32206208/
+- `fond-cuiseur.webp` — Clément Proust, https://www.pexels.com/photo/cooking-pot-on-a-gas-stove-20682392/
