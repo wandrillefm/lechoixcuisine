@@ -1,0 +1,25 @@
+# LeChoixCuisine
+
+> Site éditorial français consacré aux gros appareils de cuisine de plan de travail : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL et fours à pizza électriques. Chaque comparaison arbitre selon la place réelle occupée, la capacité utile, l'entretien, les consommables et le coût total de possession sur cinq ans, plutôt que selon la seule fiche technique.
+
+LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
+
+## Rubriques
+
+- [Machine à café grain avec broyeur](https://lechoixcuisine.fr/espresso-broyeur/) : choisir selon le système lait, le nettoyage, la place et le coût des consommables.
+- [Robot pâtissier](https://lechoixcuisine.fr/robots-patissiers/) : hauteur sous meubles hauts, capacité réelle en farine et coût de possession.
+- [Robot cuiseur](https://lechoixcuisine.fr/robots-cuiseurs/) : capacité utile, abonnements recettes et coût sur cinq ans.
+- [Air fryer XL](https://lechoixcuisine.fr/air-fryers-xl/) : double zone ou grand panier, place occupée et revêtements.
+- [Four à pizza électrique d'intérieur](https://lechoixcuisine.fr/fours-pizza/) : température réelle, place, dégagements et rangement.
+
+## Pages de décision
+
+- [Machine à café grain facile à nettoyer](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-facile-a-nettoyer/) : système lait LatteGo ou carafe, nettoyage quotidien et détartrage.
+- [Hauteur libre sous meubles hauts](https://lechoixcuisine.fr/guides/hauteur-libre-sous-meubles-hauts/) : mesurer avant d'acheter un appareil de plan de travail.
+- [Guides](https://lechoixcuisine.fr/guides/) : mesurer, entretenir et chiffrer ses gros appareils.
+
+## Transparence
+
+- [Notre méthode de comparaison](https://lechoixcuisine.fr/methode/) : critères d'arbitrage et sources utilisées.
+- [À propos](https://lechoixcuisine.fr/a-propos/) : qui publie le site.
+- [Affiliation et transparence](https://lechoixcuisine.fr/affiliation/) : le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission.
