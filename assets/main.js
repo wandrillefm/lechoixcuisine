@@ -50,3 +50,69 @@
     window.setTimeout(function () { window.location.href = url.href; }, 160);
   });
 })();
+
+/* Mesure d'audience Google Analytics 4, uniquement après consentement.
+   Événement guide : clic_amazon sur les boutons sortants Amazon. */
+(function () {
+  var GA_ID = 'G-S1N0SWLC1R';
+  var KEY = 'lcc-consentement-mesure';
+  var choice = null;
+  try { choice = window.localStorage.getItem(KEY); } catch (e) {}
+
+  function loadAnalytics() {
+    if (window.__lccGaLoaded) return;
+    window.__lccGaLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, { anonymize_ip: true });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[href]');
+    if (!link) return;
+    var url;
+    try { url = new URL(link.href, window.location.href); } catch (e) { return; }
+    if (/(^|\.)amazon\./.test(url.hostname) && window.gtag) {
+      window.gtag('event', 'clic_amazon', {
+        link_url: url.href,
+        page_path: window.location.pathname
+      });
+    }
+  });
+
+  if (choice === 'accepte') { loadAnalytics(); return; }
+  if (choice === 'refuse') return;
+
+  function showBanner() {
+    var banner = document.createElement('div');
+    banner.className = 'consent-banner';
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-label', 'Consentement à la mesure d’audience');
+    banner.innerHTML =
+      '<p>Nous utilisons Google Analytics pour compter les visites et les clics vers Amazon, ' +
+      'uniquement si vous acceptez. <a href="/confidentialite/">En savoir plus</a></p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="btn ghost" data-choice="refuse">Refuser</button>' +
+      '<button type="button" class="btn" data-choice="accepte">Accepter</button>' +
+      '</div>';
+    banner.addEventListener('click', function (event) {
+      var btn = event.target.closest('button[data-choice]');
+      if (!btn) return;
+      try { window.localStorage.setItem(KEY, btn.dataset.choice); } catch (e) {}
+      banner.remove();
+      if (btn.dataset.choice === 'accepte') loadAnalytics();
+    });
+    document.body.appendChild(banner);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', showBanner);
+  } else {
+    showBanner();
+  }
+})();
