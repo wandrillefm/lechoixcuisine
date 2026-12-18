@@ -281,3 +281,7 @@ header.site .logo{justify-content:center}
 .btn-row{display:flex;gap:.7rem;align-items:stretch;flex-wrap:wrap}
 .rating-box{display:inline-flex;align-items:center;gap:1rem;border:1px solid var(--line);background:#fffdf8;padding:0 .9rem;font-family:system-ui,sans-serif;font-size:.8rem;color:var(--muted)}
 .rating-box b{color:var(--clay);letter-spacing:.08em;font-weight:400}
+.btn-row{flex-wrap:nowrap}
+.btn-row .btn{flex:0 0 auto}
+.rating-box{flex:1 1 auto;justify-content:space-around;gap:.5rem;font-size:.76rem;padding:0 .6rem;white-space:nowrap}
+@media(max-width:560px){.rating-box{font-size:.68rem;gap:.35rem}}
