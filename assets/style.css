@@ -304,3 +304,4 @@ img{max-width:100%}
   .product-grid .product .product-media,.product-grid .product:last-child:nth-child(odd) .product-media{min-height:0;aspect-ratio:4/3}
   .rating-box{padding:.3rem .7rem;column-gap:.7rem}
 }
+.page-head h1{line-height:1.08;margin:.2rem 0 .6rem}
