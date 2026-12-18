@@ -61,3 +61,15 @@ Remplacement : Ninja AF400EU plus au catalogue officiel FR → DZ400EU (même ca
 | Unold Luigi 68816 | https://unold.de/en/products/pizzaofen-luigi | https://media.cdn.kaufland.de/product-images/original/dbc3d7f1bbea594008ff4d156b0847bc.jpg (packshot fabricant via revendeur) | unold-luigi-68816.webp |
 
 Écarts signalés dans les cartes : Unold 400/450 °C selon fiches ; Ninja Artisan écarté (extérieur uniquement).
+
+## Blenders
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Magimix Blender Power 5 XL Connect 11643 | https://www.magimix.fr/products/blender-power-5-xl?media_type=image&variant=54207927157063 | https://www.magimix.fr/cdn/shop/files/magimix_prod_11643_face_01.jpg?v=1788363908&width=800 | magimix-blender-power-5-xl-connect-11643.webp |
+| Ninja Blender 2-en-1 BN750EU | https://www.sharkninja.fr/blender-2-en-1-ninja-1-200-w-avec-pichet-21-l-et-technologie-auto-iq/BN750EU.html | https://www.emarqt.com/cdn/shop/files/NINJA-BN750EU-IMG-3.jpg?v=1714719663&width=3000 (visuel fabricant via revendeur) | ninja-blender-2-en-1-bn750eu.webp |
+| Moulinex PerfectMix+ LM81GD10 | https://www.moulinex.fr/boutique-accessoires/preparation-des-aliments/blender-et-appareil-a-smoothie/perfectmix/csp/7211003996 | https://martinique.darty-dom.com/thumbnails/product/227/227727/square/900/blender_227727.jpg (visuel fabricant via revendeur) | moulinex-perfectmix-plus-lm81gd10.webp |
+| Bosch VitaPower Serie 4 MMB6174S | https://media3.bsh-group.com/Documents/specsheet/ro-RO/MMB6174S.pdf | http://stephanis.net.sa.production.premier.siteviz.com/media/products/BLE_9BF435799FDEF.jpg?dimensions=1000x1000 (visuel fabricant via revendeur) | bosch-vitapower-serie-4-mmb6174s.webp |
+| Philips Série 5000 HR3573/90 | https://www.documents.philips.com/assets/20211216/0c0ad2886e4f489d9ff5ae0000fc6fb8.pdf | https://muncitorul.md/public/products/84/28c8deaf-6be5-49c0-801e-79b76e9853f6.webp (visuel fabricant via revendeur, CDN Philips en 403) | philips-serie-5000-hr3573-90.webp |
+
+Vérification des caractéristiques : 18 décembre 2026, fiches fabricants ci-dessus. Kenwood Blend-X Pro BLP900BK écarté (modèle discontinué).
