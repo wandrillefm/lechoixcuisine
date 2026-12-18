@@ -298,3 +298,8 @@ img{max-width:100%}
 .btn-row{gap:1rem}
 .btn-row .btn{padding:.8rem 1.1rem;font-size:.92rem}
 .rating-box{min-width:0;flex-wrap:wrap;justify-content:center;row-gap:.1rem;column-gap:.9rem;padding:.3rem .8rem;font-size:.74rem}
+/* Correctif mobile : la photo de la dernière carte ne doit pas prendre 100 % de la hauteur de la carte (superposition du pied de page) */
+@media(max-width:720px){
+  .product-grid .product .product-media,.product-grid .product:last-child:nth-child(odd) .product-media{min-height:0;aspect-ratio:4/3}
+  .rating-box{padding:.3rem .7rem;column-gap:.7rem}
+}
