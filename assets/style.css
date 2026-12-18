@@ -248,6 +248,7 @@ html.js .reveal.visible{opacity:1;transform:none}
 .fond-cuiseur{background-image:url('fond-cuiseur.webp')}
 .fond-air-fryer{background-image:url('fond-air-fryer.webp');background-position:center 30%}
 .fond-pizza{background-image:url('four-pizza.webp')}
+.fond-blender{background-image:url('fond-blender.webp')}
 .fond-guides{background-image:url('cuisine-hero.webp')}
 @media(max-width:720px){.page-head{padding:1.6rem 1.2rem 1rem}.page-head::before{background:linear-gradient(90deg,rgba(251,247,241,.96),rgba(251,247,241,.78))}.logo-mark{width:32px;height:32px}}
 

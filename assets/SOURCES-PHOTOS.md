@@ -8,3 +8,4 @@ Photos réelles, aucune image générée par IA. Licence Pexels, consultées le 
 - `fond-air-fryer.webp` — Lisa Fotios, https://www.pexels.com/photo/modern-kitchen-with-air-fryer-and-toaster-29461935/
 - `fond-espresso.webp` — Seljan Salimova, https://www.pexels.com/photo/stylish-kitchen-counter-with-green-espresso-machine-32206208/
 - `fond-cuiseur.webp` — Clément Proust, https://www.pexels.com/photo/cooking-pot-on-a-gas-stove-20682392/
+- `fond-blender.webp` — Yaroslav Shuraev, https://www.pexels.com/photo/8845082/
