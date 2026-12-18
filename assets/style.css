@@ -276,3 +276,8 @@ header.site .logo{justify-content:center}
 /* Détails produits : caractéristiques et profil adapté */
 .product-details{margin:.7rem 0 .8rem;padding-left:1.15rem;color:var(--muted);font-size:.95rem}
 .product-details li{margin-bottom:.35rem}
+
+/* Notes à droite du bouton Amazon, même hauteur */
+.btn-row{display:flex;gap:.7rem;align-items:stretch;flex-wrap:wrap}
+.rating-box{display:inline-flex;align-items:center;gap:1rem;border:1px solid var(--line);background:#fffdf8;padding:0 .9rem;font-family:system-ui,sans-serif;font-size:.8rem;color:var(--muted)}
+.rating-box b{color:var(--clay);letter-spacing:.08em;font-weight:400}
