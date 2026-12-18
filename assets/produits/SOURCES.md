@@ -86,3 +86,15 @@ Vérification des caractéristiques : 18 décembre 2026, fiches fabricants ci-de
 | Lagrange Raclette Evolution 149012 | https://lagrange.fr/de/raclette-geraet/524-raclette-evolution.html | https://lagrange.fr/img/modules/dwfproductextrafields/673cce430405f_149012.png | lagrange-evolution-149012.webp |
 
 Vérification des caractéristiques : 18 décembre 2026, fiches et notices fabricants ci-dessus. Photo d’ambiance fond-raclette.webp : Lagrange (https://lagrange.fr/img/cms/179601%20-%20Raclette%20Element%20ambiance%20fromage%20viande%20legumes%20v2.jpg).
+
+## Appareils à fondue électrique
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Lagrange Fondue Classic 349013 | https://lagrange.fr/fr/appareil-fondue/8-fondue-classic-349013.html | https://lagrange.fr/1559-product_main/fondue-classic-349013.jpg | lagrange-fondue-classic-349013.webp |
+| Tefal Simply Invents EF351412 | https://www.tefal.be/nl/p/simply-invents-ef351412-fonduetoestel-dienblad-schaaltjes-8-personen/2100071954 | https://www.cdiscount.com/pdt2/4/1/2/1/700x700/tefalef351412/rw/tefal-appareil-a-fondue-8-personnes-plateau-rota.jpg (visuel fabricant via revendeur) | tefal-simply-invents-ef351412.webp |
+| Lagrange Fondue Prestige 349401 | https://lagrange.fr/fr/appareil-fondue/487-fondue-prestige-349401.html | https://lagrange.fr/3841-product_main/fondue-prestige-349401.jpg | lagrange-fondue-prestige-349401.webp |
+| Lagrange Fondue Héritage 349501 | https://lagrange.fr/fr/appareil-fondue/658-appareil-fondue-heritage-349501.html | https://lagrange.fr/5239-product_main/appareil-fondue-heritage-349501.jpg | lagrange-fondue-heritage-349501.webp |
+| Severin FO 2470 | https://www.fritz-berger.de/artikel/severin-fo-2470-fondue-1500-w-silber-453745 | https://www.fritz-berger.de/media/pimg/42/425975/1369510_101_425975_A.png (visuel fabricant via revendeur) | severin-fo-2470.webp |
+
+Vérification des caractéristiques : 18 décembre 2026, fiches fabricants Lagrange ci-dessus, fiche Tefal et revendeur Severin. Photo d’ambiance fond-fondue.webp : https://bellerecette.com/wp-content/uploads/2026/08/la-recette-de-fondue-savoyarde-inratable-768x512.jpg (droits à confirmer via flux affiliés).
