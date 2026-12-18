@@ -259,3 +259,7 @@ html.js .reveal.visible{opacity:1;transform:none}
 /* Logo centré dans l'en-tête */
 header.site .bar{text-align:center}
 header.site .logo{justify-content:center}
+
+/* Correctif accueil : les médias des cartes vedettes ne doivent pas hériter du min-height des cartes produits */
+.featured-card .product-media{min-height:0;aspect-ratio:1/1}
+.featured-card{display:flex;flex-direction:column}
