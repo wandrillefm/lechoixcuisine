@@ -289,3 +289,8 @@ header.site .logo{justify-content:center}
 /* Notes : vrai espace entre le bouton et le bloc */
 .btn-row{gap:1.4rem}
 .rating-box{padding:0 1.2rem;gap:1.2rem}
+/* Anti-débordement horizontal */
+html,body{overflow-x:hidden}
+.cat-text{min-width:0}
+.cat-row img{max-width:40vw}
+img{max-width:100%}
