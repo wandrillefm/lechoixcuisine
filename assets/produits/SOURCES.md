@@ -74,3 +74,15 @@ Remplacement : Ninja AF400EU plus au catalogue officiel FR → DZ400EU (même ca
 | Philips Série 5000 HR3573/90 | https://www.documents.philips.com/assets/20211216/0c0ad2886e4f489d9ff5ae0000fc6fb8.pdf | https://muncitorul.md/public/products/84/28c8deaf-6be5-49c0-801e-79b76e9853f6.webp (visuel fabricant via revendeur, CDN Philips en 403) | philips-serie-5000-hr3573-90.webp |
 
 Vérification des caractéristiques : 18 décembre 2026, fiches fabricants ci-dessus. Kenwood Blend-X Pro BLP900BK écarté (modèle discontinué).
+
+## Appareils à raclette
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Tefal Gourmet Pierrade PR620D12 | https://www.tefal.fr/p/raclette-gourmet-pierrade/2100120077 | https://beytech.com.lb/wp-content/uploads/2025/12/PR620D12.jpg (visuel fabricant via revendeur) | tefal-gourmet-pierrade-pr620d12.webp |
+| Lagrange Raclette Element 179601 | https://lagrange.fr/it/index.php?controller=attachment&id_attachment=163 (notice) | https://lagrange.fr/4398-product_main/element-raclette-stone-grill-179601.jpg | lagrange-element-179601.webp |
+| Tefal Colormania RE310812 | https://www.tefal.fr/boutique-accessoires/cuisson-electrique/appareils-pierrade-et-raclette/colormania-gril-crepe-8-coupelles-noire/csp/2100113953 | https://twicpics.tefal.fr/https://dam.groupeseb.com/m/798291af509dee0e/Digital-Tefal-Raclette_Grill_Crepe-RE310812-2100113895-Photo01-tif.png?timestamp=20260119134447 | tefal-colormania-re310812.webp |
+| Lagrange Raclette Transparence 079801 | https://lagrange.fr/fr/appareil-a-raclette/541-Raclette-Transparence-8-personnes-079801.html | https://lagrange.fr/4388-product_main/raclette-transparence-8-people-079801.jpg | lagrange-transparence-079801.webp |
+| Lagrange Raclette Evolution 149012 | https://lagrange.fr/de/raclette-geraet/524-raclette-evolution.html | https://lagrange.fr/img/modules/dwfproductextrafields/673cce430405f_149012.png | lagrange-evolution-149012.webp |
+
+Vérification des caractéristiques : 18 décembre 2026, fiches et notices fabricants ci-dessus. Photo d’ambiance fond-raclette.webp : Lagrange (https://lagrange.fr/img/cms/179601%20-%20Raclette%20Element%20ambiance%20fromage%20viande%20legumes%20v2.jpg).
