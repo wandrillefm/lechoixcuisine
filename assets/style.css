@@ -294,3 +294,7 @@ html,body{overflow-x:hidden}
 .cat-text{min-width:0}
 .cat-row img{max-width:40vw}
 img{max-width:100%}
+/* Bloc notes contenu dans la carte à toutes les largeurs */
+.btn-row{gap:1rem}
+.btn-row .btn{padding:.8rem 1.1rem;font-size:.92rem}
+.rating-box{min-width:0;flex-wrap:wrap;justify-content:center;row-gap:.1rem;column-gap:.9rem;padding:.3rem .8rem;font-size:.74rem}
