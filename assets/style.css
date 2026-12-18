@@ -263,3 +263,12 @@ header.site .logo{justify-content:center}
 /* Correctif accueil : les médias des cartes vedettes ne doivent pas hériter du min-height des cartes produits */
 .featured-card .product-media{min-height:0;aspect-ratio:1/1}
 .featured-card{display:flex;flex-direction:column}
+
+/* Accueil : catégories en lignes, petite image à gauche, texte à droite */
+.cat-list{display:flex;flex-direction:column}
+.cat-row{display:flex;gap:1.6rem;align-items:center;padding:1.1rem 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.cat-row:last-child{border-bottom:1px solid var(--line)}
+.cat-row img{width:220px;height:150px;object-fit:cover;display:block;flex:0 0 auto}
+.cat-row h3{margin:.25rem 0 .35rem}
+.cat-row p{color:var(--muted);margin:0 0 .6rem}
+@media(max-width:720px){.cat-row{gap:1rem}.cat-row img{width:120px;height:100px}}
