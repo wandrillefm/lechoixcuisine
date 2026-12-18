@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré aux gros appareils de cuisine de plan de travail : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL et fours à pizza électriques. Chaque rubrique présente cinq modèles précis avec une courte description et un lien Amazon.
+> Site éditorial français consacré aux gros appareils de cuisine de plan de travail : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques et blenders puissants. Chaque rubrique présente cinq modèles précis avec une courte description et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -11,6 +11,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Robot cuiseur](https://lechoixcuisine.fr/robots-cuiseurs/) : capacité utile, abonnements recettes et coût sur cinq ans.
 - [Air fryer XL](https://lechoixcuisine.fr/air-fryers-xl/) : double zone ou grand panier, place occupée et revêtements.
 - [Four à pizza électrique d'intérieur](https://lechoixcuisine.fr/fours-pizza/) : température réelle, place, dégagements et rangement.
+- [Blender puissant](https://lechoixcuisine.fr/blenders/) : smoothies, glace pilée, bol en verre ou gobelet à emporter.
 
 ## Pages de décision
 
@@ -22,6 +23,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Machine à café grain cappuccino](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-cappuccino/) : cinq modèles pour des cappuccinos tous les matins, lait facile à nettoyer.
 
 - [Robot pâtissier pain maison](https://lechoixcuisine.fr/robots-patissiers/robot-patissier-pain-maison/) : cinq modèles pour pétrir la pâte à pain et la brioche, capacité en farine par fournée.
+
+- [Blender puissant smoothie](https://lechoixcuisine.fr/blenders/blender-puissant-smoothie/) : cinq modèles pour des smoothies onctueux, fruits surgelés et glace pilée.
 
 ## Transparence
 
