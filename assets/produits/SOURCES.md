@@ -91,7 +91,7 @@ Vérification des caractéristiques : 18 décembre 2026, fiches et notices fabri
 
 | Modèle | Page source | URL image | Fichier local |
 |---|---|---|---|
-| Lagrange Fondue Classic 349013 | https://lagrange.fr/fr/appareil-fondue/8-fondue-classic-349013.html | https://lagrange.fr/1559-product_main/fondue-classic-349013.jpg | lagrange-fondue-classic-349013.webp |
+| Lagrange Fondue Classic 349013 | https://lagrange.fr/fr/appareil-fondue/8-fondue-classic-349013.html | https://lagrange.fr/1561-product_main/fondue-classic-349013.jpg | lagrange-fondue-classic-349013.webp |
 | Tefal Simply Invents EF351412 | https://www.tefal.be/nl/p/simply-invents-ef351412-fonduetoestel-dienblad-schaaltjes-8-personen/2100071954 | https://www.cdiscount.com/pdt2/4/1/2/1/700x700/tefalef351412/rw/tefal-appareil-a-fondue-8-personnes-plateau-rota.jpg (visuel fabricant via revendeur) | tefal-simply-invents-ef351412.webp |
 | Lagrange Fondue Prestige 349401 | https://lagrange.fr/fr/appareil-fondue/487-fondue-prestige-349401.html | https://lagrange.fr/3841-product_main/fondue-prestige-349401.jpg | lagrange-fondue-prestige-349401.webp |
 | Lagrange Fondue Héritage 349501 | https://lagrange.fr/fr/appareil-fondue/658-appareil-fondue-heritage-349501.html | https://lagrange.fr/5239-product_main/appareil-fondue-heritage-349501.jpg | lagrange-fondue-heritage-349501.webp |
