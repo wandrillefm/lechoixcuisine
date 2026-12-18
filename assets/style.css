@@ -272,3 +272,7 @@ header.site .logo{justify-content:center}
 .cat-row h3{margin:.25rem 0 .35rem}
 .cat-row p{color:var(--muted);margin:0 0 .6rem}
 @media(max-width:720px){.cat-row{gap:1rem}.cat-row img{width:120px;height:100px}}
+
+/* Détails produits : caractéristiques et profil adapté */
+.product-details{margin:.7rem 0 .8rem;padding-left:1.15rem;color:var(--muted);font-size:.95rem}
+.product-details li{margin-bottom:.35rem}
