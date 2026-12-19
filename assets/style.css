@@ -312,3 +312,5 @@ img{max-width:100%}
 
 .price-note{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted);margin:0 0 .5rem}
 .price-note::first-letter{font-weight:700}
+
+@media(max-width:640px){.btn-row{flex-direction:column;align-items:stretch}.btn-row .btn{text-align:center}.rating-box{justify-content:center}}
