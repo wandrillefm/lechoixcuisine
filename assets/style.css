@@ -309,3 +309,6 @@ img{max-width:100%}
   .rating-box{padding:.3rem .7rem;column-gap:.7rem}
 }
 .page-head h1{line-height:1.08;margin:.2rem 0 .6rem}
+
+.price-note{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted);margin:0 0 .5rem}
+.price-note::first-letter{font-weight:700}
