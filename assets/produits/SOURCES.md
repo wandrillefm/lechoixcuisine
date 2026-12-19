@@ -98,3 +98,27 @@ Vérification des caractéristiques : 18 décembre 2026, fiches et notices fabri
 | Severin FO 2470 | https://www.fritz-berger.de/artikel/severin-fo-2470-fondue-1500-w-silber-453745 | https://www.fritz-berger.de/media/pimg/42/425975/1369510_101_425975_A.png (visuel fabricant via revendeur) | severin-fo-2470.webp |
 
 Vérification des caractéristiques : 18 décembre 2026, fiches fabricants Lagrange ci-dessus, fiche Tefal et revendeur Severin. Photo d’ambiance fond-fondue.webp : https://bellerecette.com/wp-content/uploads/2026/08/la-recette-de-fondue-savoyarde-inratable-768x512.jpg (droits à confirmer via flux affiliés).
+
+## Crêpières électriques
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Lagrange Crêpière Tradi' Duo 109017 | https://www.leconseilmalin.fr/les-meilleures-crepieres/ | https://www.leconseilmalin.fr/wp-content/uploads/2021/12/crepiere-lagrange.jpg (visuel fabricant via revendeur) | lagrange-tradi-duo-109017.webp |
+| Tefal Crep'Party Colormania PY559312 | https://www.tefal.fr/p/crepparty-colormania/2100078561 | https://twicpics.tefal.fr/https://dam.groupeseb.com/m/0c30f9e327202af2/Digital-01_PY5593FINALPRODUCTPACKSHOT-tif.png?timestamp=20260117071712 | tefal-crepparty-colormania-py559312.webp |
+| Krampouz Billig CEBPA3AO | https://www.krampouz.com/en/product/billig-crepe-maker/ | https://crown-chr.com/40796-large_default/crepiere-o-35-cm-billig-krampouz.jpg (visuel fabricant via revendeur) | krampouz-billig-cebpa3ao.webp |
+| H.Koenig KREP56 | https://eng.hkoenig.com/s/44857_351742_crepe-maker-with-reversible-plate | https://cdn.manomano.com/images/images_products/34468816/P/135010953_1.jpg (visuel fabricant via revendeur) | hkoenig-krep56.webp |
+| Russell Hobbs Fiesta 20920-56 | https://euronics.hu/elektromos-palacsintasuto/russell-hobbs-20920-56-fiesta-palacsintasuto-p161063 | https://images.euronics.hu/product_images/800x600/resize/s1_dl24m69r.jpg?v=3 (visuel fabricant via revendeur) | russell-hobbs-fiesta-20920-56.webp |
+
+Vérification des caractéristiques : 19 décembre 2026, fiches fabricants Tefal, Krampouz et H.Koenig, revendeurs pour Lagrange et Russell Hobbs. Photo d'ambiance fond-crepiere.webp : Krampouz Billig via revendeur (https://lerepaireduchef.fr/wp-content/uploads/2022/12/appareil-a-crepes-diametre-35-cm-krampouz.jpg, droits à confirmer via flux affiliés).
+
+## Gaufriers à plaques amovibles
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Lagrange Premium Gaufres 019122 | https://lagrange.fr/fr/cuisinez-avec-lagrange/Article/decouvrez-le-gaufrier-premium-gaufres-ii.html | https://lagrange.fr/721-thickbox_default/premium-gaufrier.jpg | lagrange-premium-gaufres-019122.webp |
+| Tefal King Size 4 en 1 WM755D12 | https://www.tefal.fr/sandwich-buying-guide | https://guadeloupe.darty-dom.com/thumbnails/product/488/488743/square/900/gaufrier-croque-monsieur_488743.jpg (visuel fabricant via revendeur) | tefal-king-size-wm755d12.webp |
+| Lagrange 4 Gaufres 089002 | https://www.procie.com/datas/Visuels/fiches_techniques/089006.pdf | https://static-pepper.dealabs.com/threads/raw/aPjzN/3189962_1/re/768x768/qt/60/3189962_1.jpg (visuel fabricant via revendeur) | lagrange-4-gaufres-089002.webp |
+| Tefal Snack Collection SW853D12 | https://www.bersoult.fr/wp-content/uploads/2023/04/notice-tefal-sw853d12-snack-collection-croque-gaufres-2-TEF3045386363650.pdf | https://media.adeo.com/mkp/92735c31f957ffdacc3bdf6d1d5e9ea8/media.jpg (visuel fabricant via revendeur) | tefal-snack-collection-sw853d12.webp |
+| Moulinex Break Time SJ615612 | https://media.adeo.com/mkp/6cccd021f02157904326599e8eb3df5f/media.pdf | https://www.cdiscount.com/pdt2/7/0/0/2/700x700/mou3045386374700/rw/gaufrier-moulinex-break-time-sj615612.jpg (visuel fabricant via revendeur) | moulinex-break-time-sj615612.webp |
+
+Vérification des caractéristiques : 19 décembre 2026, fiches et notices fabricants ci-dessus. Photo d'ambiance fond-gaufrier.webp : gaufres aux fruits rouges via revendeur éditorial (https://img.mesrecettesfaciles.fr/2021-05/gaufres-aux-fruits-rouges-ake-1200.webp, droits à confirmer via flux affiliés).
