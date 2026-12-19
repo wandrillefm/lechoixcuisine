@@ -252,6 +252,7 @@ html.js .reveal.visible{opacity:1;transform:none}
 .fond-raclette{background-image:url('fond-raclette.webp')}
 .fond-fondue{background-image:url('fond-fondue.webp')}
 .fond-crepiere{background-image:url('fond-crepiere.webp')}
+.fond-gaufrier{background-image:url('fond-gaufrier.webp')}
 .fond-guides{background-image:url('cuisine-hero.webp')}
 @media(max-width:720px){.page-head{padding:1.6rem 1.2rem 1rem}.page-head::before{background:linear-gradient(90deg,rgba(251,247,241,.96),rgba(251,247,241,.78))}.logo-mark{width:32px;height:32px}}
 
