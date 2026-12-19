@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré aux gros appareils de cuisine de plan de travail : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique et crêpières électriques. Chaque rubrique présente cinq modèles précis avec une courte description et un lien Amazon.
+> Site éditorial français consacré aux gros appareils de cuisine de plan de travail : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques et gaufriers à plaques amovibles. Chaque rubrique présente cinq modèles précis avec une courte description et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -15,6 +15,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Appareil à raclette](https://lechoixcuisine.fr/raclette/) : huit poêlons, pierre de cuisson, plaque gril crêpe ou plateaux en verre.
 - [Appareil à fondue électrique](https://lechoixcuisine.fr/fondue/) : caquelon antiadhésif, céramique ou inox pour huit personnes.
 - [Crêpière électrique](https://lechoixcuisine.fr/crepieres/) : grande plaque, mini-crêpes à six ou fonte bretonne.
+- [Gaufrier](https://lechoixcuisine.fr/gaufriers/) : plaques amovibles, gaufres belges, croque-monsieur et paninis.
 
 ## Pages de décision
 
@@ -37,6 +38,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 
 - [Crêpière électrique facile](https://lechoixcuisine.fr/crepieres/crepiere-electrique-facile/) : cinq modèles pour réussir ses crêpes maison, nettoyage simple.
 
+- [Gaufrier plaques amovibles](https://lechoixcuisine.fr/gaufriers/gaufrier-plaques-amovibles/) : cinq modèles pour gaufres maison et croque-monsieur, nettoyage facile.
+
 ## Articles
 
 - [Articles](https://lechoixcuisine.fr/articles/) : émergences d’appareils et choix entre familles, sans prix ni bouton d’achat.
@@ -49,6 +52,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Raclette ou fondue](https://lechoixcuisine.fr/articles/raclette-ou-fondue/) : poêlons ou caquelon, accompagnements, convives, nettoyage.
 
 - [Crêpière ou poêle à crêpes](https://lechoixcuisine.fr/articles/crepiere-ou-poele-a-crepes/) : soirée crêpes à table ou poêle du placard, nettoyage et rangement.
+
+- [Gaufrier plaques amovibles ou fixes](https://lechoixcuisine.fr/articles/gaufrier-plaques-amovibles-ou-fixes/) : nettoyage, croque-monsieur, puissance et rangement.
 
 ## Transparence
 
