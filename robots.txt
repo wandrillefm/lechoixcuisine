@@ -36,4 +36,19 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
 Sitemap: https://lechoixcuisine.fr/sitemap.xml

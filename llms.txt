@@ -1,16 +1,16 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré aux gros appareils de cuisine de plan de travail : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques et gaufriers à plaques amovibles. Chaque rubrique présente cinq modèles précis avec une courte description et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles et autres appareils du quotidien. Chaque page présente cinq modèles précis avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
 
-LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
+LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs, arrondis et datés ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
 ## Rubriques
 
 - [Machine à café grain avec broyeur](https://lechoixcuisine.fr/espresso-broyeur/) : choisir selon le système lait, le nettoyage, la place et le coût des consommables.
 - [Robot pâtissier](https://lechoixcuisine.fr/robots-patissiers/) : cinq modèles pour gâteaux, brioches et pain maison.
-- [Robot cuiseur](https://lechoixcuisine.fr/robots-cuiseurs/) : capacité utile, abonnements recettes et coût sur cinq ans.
+- [Robot cuiseur](https://lechoixcuisine.fr/robots-cuiseurs/) : capacité utile, découpe légumes et abonnements recettes.
 - [Air fryer XL](https://lechoixcuisine.fr/air-fryers-xl/) : double zone ou grand panier, place occupée et revêtements.
-- [Four à pizza électrique d'intérieur](https://lechoixcuisine.fr/fours-pizza/) : température réelle, place, dégagements et rangement.
+- [Four à pizza électrique d'intérieur](https://lechoixcuisine.fr/fours-pizza/) : température réelle et cuisson de pizzas maison.
 - [Blender puissant](https://lechoixcuisine.fr/blenders/) : smoothies, glace pilée, bol en verre ou gobelet à emporter.
 - [Appareil à raclette](https://lechoixcuisine.fr/raclette/) : huit poêlons, pierre de cuisson, plaque gril crêpe ou plateaux en verre.
 - [Appareil à fondue électrique](https://lechoixcuisine.fr/fondue/) : caquelon antiadhésif, céramique ou inox pour huit personnes.
@@ -59,4 +59,4 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 
 - [Notre méthode de comparaison](https://lechoixcuisine.fr/methode/) : critères d'arbitrage et sources utilisées.
 - [À propos](https://lechoixcuisine.fr/a-propos/) : qui publie le site.
-- [Affiliation et transparence](https://lechoixcuisine.fr/affiliation/) : le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission.
+- [Affiliation et transparence](https://lechoixcuisine.fr/affiliation/) : prix indicatifs arrondis et datés, aucun lien affilié ni commission actuellement.
