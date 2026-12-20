@@ -122,3 +122,15 @@ Vérification des caractéristiques : 19 décembre 2026, fiches fabricants Tefal
 | Moulinex Break Time SJ615612 | https://media.adeo.com/mkp/6cccd021f02157904326599e8eb3df5f/media.pdf | https://www.cdiscount.com/pdt2/7/0/0/2/700x700/mou3045386374700/rw/gaufrier-moulinex-break-time-sj615612.jpg (visuel fabricant via revendeur) | moulinex-break-time-sj615612.webp |
 
 Vérification des caractéristiques : 19 décembre 2026, fiches et notices fabricants ci-dessus. Photo d'ambiance fond-gaufrier.webp : gaufres aux fruits rouges via revendeur éditorial (https://img.mesrecettesfaciles.fr/2021-05/gaufres-aux-fruits-rouges-ake-1200.webp, droits à confirmer via flux affiliés).
+
+## Sorbetières
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Ninja Creami NC300EU | https://www.fnac.com/Sorbetiere-Ninja-Creami-NC300EU-473-ml-800-W-Noir-et-Argent/a16739851/w-4 | https://www.nordicnest.de/assets/blobs/ninja-ninja-creami-nc300-eismaschine-edelstahl-schwarz/606971-01_1_KTProductImageMain-39f43a39aa.jpeg?preset=medium&dpr=2 (visuel fabricant via revendeur) | ninja-creami-nc300eu.webp |
+| Magimix Gelato Expert 11680 | https://www.rueducommerce.fr/p/m24073357105.html | https://assets.products-live.ao.com/Images/44382dc5-ffa3-4faa-a0a3-8a5494d6cae6/1280x1280/f8dfaf440e3d5ad0097d09c0469ed169_4.jpg (visuel fabricant via revendeur) | magimix-gelato-expert-11680.webp |
+| H.Koenig HF320 | https://eng.hkoenig.com/s/44904_304639_ice-cream-maker | https://meilleure-innovation.com/wp-content/uploads/2022/05/h-koenig-hf320-1.png (visuel fabricant via revendeur) | hkoenig-hf320.webp |
+| Lagrange Sorbetière 409001 | https://www.carrefour.fr/p/sorbetiere-traditionnelle-1-5l-409001-lagrange-3196204090019 | https://media.carrefour.fr/media/referential/media/1821f747265542adaf34bf02fb708b4f/p_540x540/3196204090019_0.jpg (visuel fabricant via revendeur) | lagrange-sorbetiere-409001.webp |
+| SEB Gelato IG500131 | https://www.expert.be/fr/pr/seb-machine-a-glace-gelato-ig500/product-sheet | https://www.cdiscount.com/pdt2/1/3/1/1/700x700/sebig500131/rw/seb-ig500131-sorbetiere-gelato-capacite-1-l-bl.jpg (visuel fabricant via revendeur) | seb-gelato-ig500131.webp |
+
+Vérification des caractéristiques et prix indicatifs : 20 décembre 2026, fiches revendeurs/fabricants ci-dessus. Photo d'ambiance fond-sorbetiere.webp : Pexels (https://images.pexels.com/photos/7761791/pexels-photo-7761791.jpeg, droits à confirmer via flux affiliés).
