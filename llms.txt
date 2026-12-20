@@ -21,8 +21,6 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 ## Pages de décision
 
 - [Machine à café grain facile à nettoyer](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-facile-a-nettoyer/) : système lait LatteGo ou carafe, nettoyage quotidien et détartrage.
-- [Hauteur libre sous meubles hauts](https://lechoixcuisine.fr/guides/hauteur-libre-sous-meubles-hauts/) : mesurer avant d'acheter un appareil de plan de travail.
-- [Guides](https://lechoixcuisine.fr/guides/) : mesurer, entretenir et chiffrer ses gros appareils.
 
 - [Air fryer double tiroir ou simple](https://lechoixcuisine.fr/air-fryers-xl/air-fryer-double-tiroir-ou-simple/) : deux plats en même temps ou un seul grand panier.
 - [Machine à café grain cappuccino](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-cappuccino/) : cinq modèles pour des cappuccinos tous les matins, lait facile à nettoyer.
@@ -188,3 +186,7 @@ Non, actuellement : aucun lien affilié, aucune commission. Les boutons pointent
 - [Notre méthode de comparaison](https://lechoixcuisine.fr/methode/) : critères d'arbitrage et sources utilisées.
 - [À propos](https://lechoixcuisine.fr/a-propos/) : qui publie le site.
 - [Affiliation et transparence](https://lechoixcuisine.fr/affiliation/) : prix indicatifs arrondis et datés, aucun lien affilié ni commission actuellement.
+
+## Mesurer la place (si besoin)
+
+- [Hauteur libre sous meubles hauts, hauteur du comptoir et place réelle](https://lechoixcuisine.fr/guides/hauteur-libre-sous-meubles-hauts/) : pour les appareils hauts (air fryer XL, espresso broyeur, robots) quand la place sous les meubles hauts ou sur le plan de travail est juste.
