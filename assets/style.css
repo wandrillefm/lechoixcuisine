@@ -143,7 +143,7 @@ footer.site{padding:2.8rem 0 1.6rem}
 .featured-card h3{font-size:1.3rem}
 .featured-card p{font-size:.92rem}
 @media(max-width:1000px){.product-grid{grid-template-columns:repeat(2,1fr)}.product-grid .product:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1.2fr}}
-@media(max-width:720px){body{font-size:16px}.hero-photo{padding:38vh 1rem 1rem}.product-grid{grid-template-columns:1fr}.product-grid .product:last-child:nth-child(odd){display:flex}.trust{padding:2rem 1.25rem}.criteria,.intro{padding-left:1rem;padding-right:1rem}}
+@media(max-width:720px){body{font-size:16px}.hero-photo{padding:24vh 1rem 1rem}.hero-photo>img{object-position:center 35%}.product-grid{grid-template-columns:1fr}.product-grid .product:last-child:nth-child(odd){display:flex}.trust{padding:2rem 1.25rem}.criteria,.intro{padding-left:1rem;padding-right:1rem}}
 
 /* Animation entre pages : fondu léger, sans effet spectacle */
 @view-transition{navigation:auto}
