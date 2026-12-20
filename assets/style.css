@@ -320,3 +320,5 @@ img{max-width:100%}
 .page-head .lede{color:#463a30}.page-head .meta{color:#5a4c40}
 
 @media(min-width:721px){.hero-photo>img{object-position:center 45%}}
+
+@media(max-width:720px){.page-head{background-image:none!important;background:#fff}.page-head::before{display:none}.hero-photo{background:#fff;padding:1rem}.hero-photo>img{display:none}}
