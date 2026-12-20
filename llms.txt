@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace et autres appareils du quotidien. Chaque page présente cinq modèles précis avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques et autres appareils du quotidien. Chaque page présente cinq modèles précis avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs, arrondis et datés ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -17,6 +17,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Crêpière électrique](https://lechoixcuisine.fr/crepieres/) : grande plaque, mini-crêpes à six ou fonte bretonne.
 - [Gaufrier](https://lechoixcuisine.fr/gaufriers/) : plaques amovibles, gaufres belges, croque-monsieur et paninis.
 - [Sorbetière](https://lechoixcuisine.fr/sorbetieres/) : glace maison et sorbets, compresseur, cuve accumulatrice ou pots à congeler.
+- [Mijoteuse électrique](https://lechoixcuisine.fr/mijoteuses/) : plats mijotés en famille, capacité 3,5 à 8 L, programmable ou simple à molette.
 
 ## Pages de décision
 
@@ -41,6 +42,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 
 - [Sorbetière facile glace maison](https://lechoixcuisine.fr/sorbetieres/sorbetiere-facile-glace-maison/) : cinq modèles simples pour sorbets et glaces, prix indicatifs datés.
 
+- [Mijoteuse électrique](https://lechoixcuisine.fr/mijoteuses/mijoteuse-electrique/) : cinq modèles précis, programmable avec minuterie ou simple à molette, capacités 3,5 à 8 L, prix indicatifs datés.
+
 ## Articles
 
 - [Articles](https://lechoixcuisine.fr/articles/) : émergences d’appareils et choix entre familles, sans prix ni bouton d’achat.
@@ -61,6 +64,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Quel appareil de cuisine offrir à Noël](https://lechoixcuisine.fr/articles/quel-appareil-cuisine-offrir-noel/) : idées cadeaux utiles (raclette, fondue, crêpière, gaufrier, sorbetière) selon le budget.
 
 - [Cadeau cuisine pour quelqu’un qui aime cuisiner](https://lechoixcuisine.fr/articles/cadeau-cuisine-quelqu-un-qui-aime-cuisiner/) : robot pâtissier, café grain, four à pizza ou air fryer large selon sa passion.
+
+- [Mijoteuse ou multicuiseur](https://lechoixcuisine.fr/articles/mijoteuse-ou-multicuiseur/) : cuisson lente toute la journée ou programmes rapides, le critère rythme de cuisine.
 
 ## Questions-réponses
 
@@ -173,6 +178,14 @@ Compresseur (Magimix Gelato Expert 11680, 520 à 550 € selon vendeur, relevé 
 
 **Peut-on faire de la glace maison sans sorbetière ?**
 Oui : crème fouettée et lait concentré congelés, ou sorbet gratté à la fourchette pendant la prise. La sorbetière apporte le turbinage continu et une texture plus fine. Article : https://lechoixcuisine.fr/articles/glace-maison-sans-sorbetiere-ou-avec/
+
+### Mijoteuse électrique
+
+**Quelle mijoteuse électrique choisir pour une famille ?**
+3,5 L pour 3 à 4 personnes, comme la Crock-Pot CSC113X programmable (prix indicatif : 50 à 62 € selon vendeur, relevé le 20 déc. 2026) ou la Russell Hobbs 22740-56 (38 à 55 €) dont la cuve saisit la viande sur la plaque ; 5,7 à 8 L pour les grandes familles, comme la Crock-Pot SCCPBPP605 (80 à 112 €) ou la Ninja PossibleCooker MC1001EU 8 L (145 à 180 €). Détail : https://lechoixcuisine.fr/mijoteuses/mijoteuse-electrique/
+
+**Mijoteuse ou multicuiseur, que choisir ?**
+La mijoteuse cuit lentement pendant des heures sans surveillance, idéale si l'on prépare le matin pour le soir ; le multicuiseur saisit, cuit à la vapeur et mijote plus vite, pour un seul appareil polyvalent au quotidien. Article : https://lechoixcuisine.fr/articles/mijoteuse-ou-multicuiseur/
 
 ### Idées cadeaux
 
