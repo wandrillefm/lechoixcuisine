@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles et autres appareils du quotidien. Chaque page présente cinq modèles précis avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace et autres appareils du quotidien. Chaque page présente cinq modèles précis avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs, arrondis et datés ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -16,6 +16,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Appareil à fondue électrique](https://lechoixcuisine.fr/fondue/) : caquelon antiadhésif, céramique ou inox pour huit personnes.
 - [Crêpière électrique](https://lechoixcuisine.fr/crepieres/) : grande plaque, mini-crêpes à six ou fonte bretonne.
 - [Gaufrier](https://lechoixcuisine.fr/gaufriers/) : plaques amovibles, gaufres belges, croque-monsieur et paninis.
+- [Sorbetière](https://lechoixcuisine.fr/sorbetieres/) : glace maison et sorbets, compresseur, cuve accumulatrice ou pots à congeler.
 
 ## Pages de décision
 
@@ -40,6 +41,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 
 - [Gaufrier plaques amovibles](https://lechoixcuisine.fr/gaufriers/gaufrier-plaques-amovibles/) : cinq modèles pour gaufres maison et croque-monsieur, nettoyage facile.
 
+- [Sorbetière facile glace maison](https://lechoixcuisine.fr/sorbetieres/sorbetiere-facile-glace-maison/) : cinq modèles simples pour sorbets et glaces, prix indicatifs datés.
+
 ## Articles
 
 - [Articles](https://lechoixcuisine.fr/articles/) : émergences d’appareils et choix entre familles, sans prix ni bouton d’achat.
@@ -54,6 +57,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Crêpière ou poêle à crêpes](https://lechoixcuisine.fr/articles/crepiere-ou-poele-a-crepes/) : soirée crêpes à table ou poêle du placard, nettoyage et rangement.
 
 - [Gaufrier plaques amovibles ou fixes](https://lechoixcuisine.fr/articles/gaufrier-plaques-amovibles-ou-fixes/) : nettoyage, croque-monsieur, puissance et rangement.
+
+- [Glace maison sans sorbetière ou avec](https://lechoixcuisine.fr/articles/glace-maison-sans-sorbetiere-ou-avec/) : méthodes sans machine contre turbinage, le critère fréquence.
 
 ## Questions-réponses
 
@@ -155,6 +160,17 @@ Le Lagrange Premium Gaufres 019122 (120 à 130 € selon vendeur, relevé le 20 
 
 **Quel gaufrier pour quatre gaufres à la fois ?**
 Le Lagrange 4 Gaufres 089002 (autour de 300 €, relevé le 20 déc. 2026) : quatre gaufres de Bruxelles en même temps, 1 700 W. Détail : https://lechoixcuisine.fr/gaufriers/
+
+### Sorbetière
+
+**Quelle sorbetière facile pour glace maison choisir ?**
+La Lagrange Sorbetière 409001 (autour de 45 €, relevé le 20 déc. 2026), cuve de 1,5 L à congeler la veille, pour débuter ; ou la Ninja Creami NC300EU (180 à 250 € selon vendeur), trois pots de 473 ml préparés à l'avance, parfum par parfum. Détail : https://lechoixcuisine.fr/sorbetieres/sorbetiere-facile-glace-maison/
+
+**Sorbetière à compresseur ou cuve à congeler ?**
+Compresseur (Magimix Gelato Expert 11680, 520 à 550 € selon vendeur, relevé le 20 déc. 2026) pour une glace le jour même en environ 30 minutes ; cuve accumulatrice (SEB Gelato IG500131, 73 à 80 €) si l'on accepte de congeler la cuve la veille. Détail : https://lechoixcuisine.fr/sorbetieres/
+
+**Peut-on faire de la glace maison sans sorbetière ?**
+Oui : crème fouettée et lait concentré congelés, ou sorbet gratté à la fourchette pendant la prise. La sorbetière apporte le turbinage continu et une texture plus fine. Article : https://lechoixcuisine.fr/articles/glace-maison-sans-sorbetiere-ou-avec/
 
 ### Le site
 
