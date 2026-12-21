@@ -134,3 +134,15 @@ Vérification des caractéristiques : 19 décembre 2026, fiches et notices fabri
 | SEB Gelato IG500131 | https://www.expert.be/fr/pr/seb-machine-a-glace-gelato-ig500/product-sheet | https://www.cdiscount.com/pdt2/1/3/1/1/700x700/sebig500131/rw/seb-ig500131-sorbetiere-gelato-capacite-1-l-bl.jpg (visuel fabricant via revendeur) | seb-gelato-ig500131.webp |
 
 Vérification des caractéristiques et prix indicatifs : 20 décembre 2026, fiches revendeurs/fabricants ci-dessus. Photo d'ambiance fond-sorbetiere.webp : Pexels (https://images.pexels.com/photos/7761791/pexels-photo-7761791.jpeg, droits à confirmer via flux affiliés).
+
+## Mixeurs plongeants soupe
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Braun MultiQuick 9 MQ9147X | https://www.fnac.com/Mixeur-BRAUN-1200-W-0-6-L-noir/a23423698/w-4 | https://cdn.manomano.com/braun-mq9147x-multiquick-9-stabmixer-L-21853038-57206770_1.jpg (visuel fabricant via revendeur) | braun-multiquick-9-mq9147x.webp |
+| Moulinex Quickchef+ DD67L810 | https://www.donbellone.fr/fiche/moulinex-quickchef-mixeur-plongeant-1000-w-avec-accessoires.md | https://m.media-amazon.com/images/I/61IT3L10FPL._AC_SL1500_.jpg (visuel fabricant via revendeur) | moulinex-quickchef-plus-dd67l810.webp |
+| Kenwood Triblade XL+ HBM60.007GY | https://www.donbellone.fr/fiche/kenwood-triblade-xl-mixeur-plongeant-avec-presse-puree.md | https://www.mhcworld.co.za/cdn/shop/products/kenwood-hand-blender-kenwood-hand-blender-triblade-xl-hbm60-007gy-30630587859033.jpg?v=1668289316&width=1200 (visuel fabricant via revendeur) | kenwood-triblade-xl-plus-hbm60-007gy.webp |
+| Bosch ErgoMaster MSM4B620 | https://bigshopper.fr/product/bosch-mixeur-plongeant-ergomaster-serie-4-msm4b620-907401233.htm | https://media3.bsh-group.com/Product_Shots/5120x/19850963_MSM4B620_STP_def.webp (visuel fabricant) | bosch-ergomaster-msm4b620.webp |
+| Bamix SwissLine M200 | https://www.galaxus.fr/en/s2/product/bamix-swissline-hand-blender-31434884 | https://cdn.couteaux-du-chef.fr/77592-large750new/bamix-mixeur-plongeant-m200-swiss-line-argent.jpg (visuel fabricant via revendeur) | bamix-swissline-m200.webp |
+
+Vérification des caractéristiques et prix indicatifs : 21 décembre 2026, fiches revendeurs/fabricants ci-dessus. Photo d'ambiance fond-mixeur-plongeant.webp : velouté de courge (https://www.leptitmarais.fr/photos-d2e4/m/veloute-de-courge-et-lentilles-corail-une-soupe-douce-pour-l-hiver-1200.webp, 1200x800, droits à confirmer via flux affiliés).
