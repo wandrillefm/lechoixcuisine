@@ -322,3 +322,21 @@ img{max-width:100%}
 @media(min-width:721px){.hero-photo>img{object-position:center 45%}}
 
 @media(max-width:720px){.page-head{background-image:none!important;background:#fff}.page-head::before{display:none}.hero-photo{background:#fff;padding:1rem}.hero-photo>img{display:none}}
+
+/* Top 3 phares + voir plus (2026-12-21) */
+.product{position:relative}
+.rank-badge{position:absolute;top:14px;left:14px;z-index:2;background:#9a3b26;color:#fbf7f1;font-size:.8rem;font-weight:700;letter-spacing:.02em;padding:5px 10px;border-radius:999px}
+.top3-compare{margin:0 0 28px}
+.top3-compare h3{margin:0 0 12px}
+.top3-scroll{overflow-x:auto}
+.top3-table{width:100%;border-collapse:collapse;font-size:.95rem;background:#fff}
+.top3-table th,.top3-table td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid #e4d8c8}
+.top3-table thead th{background:#f3ead9}
+.more-products{margin:8px 0 0}
+.more-products>summary{cursor:pointer;display:inline-block;font-weight:700;color:#9a3b26;border:1.5px solid #9a3b26;border-radius:999px;padding:10px 18px;background:#fff}
+.more-products>summary:hover{background:#f3ead9}
+.more-products[open]>summary{margin-bottom:20px}
+@media (max-width:640px){
+  .top3-table{min-width:560px}
+  .more-products>summary{display:block;text-align:center}
+}
