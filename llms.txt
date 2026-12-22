@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs, arrondis et datés ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -19,6 +19,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Sorbetière](https://lechoixcuisine.fr/sorbetieres/) : glace maison et sorbets, compresseur, cuve accumulatrice ou pots à congeler.
 - [Mijoteuse électrique](https://lechoixcuisine.fr/mijoteuses/) : plats mijotés en famille, capacité 3,5 à 8 L, programmable ou simple à molette.
 - [Mixeur plongeant](https://lechoixcuisine.fr/mixeurs-plongeants/) : soupes et veloutés mixés dans la casserole, 1 000 à 1 200 W ou Bamix 17 000 tr/min.
+- [Multicuiseur](https://lechoixcuisine.fr/multicuiseurs/) : cuisson sous pression guidée ou simple, 5,7 à 7,5 L, Cookeo, Instant Pot et Ninja Foodi.
 
 ## Pages de décision
 
@@ -47,6 +48,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Mijoteuse électrique](https://lechoixcuisine.fr/mijoteuses/mijoteuse-electrique/) : cinq modèles précis, programmable avec minuterie ou simple à molette, capacités 3,5 à 8 L, prix indicatifs datés.
 - [Mixeur plongeant soupe](https://lechoixcuisine.fr/mixeurs-plongeants/mixeur-plongeant-soupe/) : cinq modèles pour veloutés lisses sans morceaux, prix indicatifs relevés le 21 déc. 2026.
 - [Machine à café grain silencieuse](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-silencieuse/) : cinq modèles au broyage discret, Philips SilentBrew certifié Quiet Mark, Melitta CI Touch double bac, JURA E8, prix indicatifs relevés le 22 déc. 2026.
+- [Multicuiseur](https://lechoixcuisine.fr/multicuiseurs/multicuiseur/) : cinq modèles précis, Moulinex Cookeo Touch Wifi CE902800 guidé pas à pas, Cookeo+ CE85B510, Instant Pot Duo 60 5,7 L à cuve inox, Ninja Foodi OP300EU et MAX OL750EU, prix indicatifs relevés le 22 déc. 2026.
 
 ## Articles
 
@@ -74,6 +76,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Air fryer ou four](https://lechoixcuisine.fr/articles/air-fryer-ou-four/) : croustillant rapide et petites fournées contre grandes quantités et pâtisserie, le critère taille des fournées.
 - [Soupe maison, mixeur plongeant ou blender](https://lechoixcuisine.fr/articles/soupe-maison-mixeur-plongeant-ou-blender/) : soupe mixée dans la casserole contre velouté fin au bol, le critère quantité.
 - [Pourquoi le café grain remplace les capsules à la maison](https://lechoixcuisine.fr/articles/pourquoi-le-cafe-grain-remplace-les-capsules/) : goût fraîchement moulu, coût à la tasse, déchets, cappuccino du matin.
+- [Robot cuiseur ou multicuiseur](https://lechoixcuisine.fr/articles/robot-cuiseur-ou-multicuiseur/) : mixer et pétrir contre cuisson sous pression guidée, le critère cuisine de semaine.
 
 ## Questions-réponses
 
@@ -246,3 +249,9 @@ La Philips Série 3300 LatteGo EP3347/90 (360 à 500 € selon vendeur, relevé 
 
 **Pourquoi le café grain remplace-t-il les capsules ?**
 Goût du grain moulu à la seconde, coût à la tasse plus bas dès plusieurs cafés par jour, marc compostable au lieu de capsules vides, et cappuccino maison. Article : https://lechoixcuisine.fr/articles/pourquoi-le-cafe-grain-remplace-les-capsules/
+
+**Quel multicuiseur choisir pour une famille ?**
+Le Moulinex Cookeo Touch Wifi CE902800 (6 L, 280 à 300 € selon vendeur, relevé le 22 déc. 2026) guide chaque recette pas à pas en photos et vidéos sur écran tactile. L'Instant Pot Duo 60 5,7 L (65 à 110 € selon vendeur) est le choix simple sans recettes imposées, avec une cuve en inox. Détail : https://lechoixcuisine.fr/multicuiseurs/multicuiseur/
+
+**Robot cuiseur ou multicuiseur, que choisir ?**
+Le robot cuiseur mixe, hache et pétrit en plus de cuire ; le multicuiseur cuit sous pression, mijote et dore sans lame qui tourne, plus vite pour les plats en sauce du quotidien. Article : https://lechoixcuisine.fr/articles/robot-cuiseur-ou-multicuiseur/
