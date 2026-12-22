@@ -146,3 +146,13 @@ Vérification des caractéristiques et prix indicatifs : 20 décembre 2026, fich
 | Bamix SwissLine M200 | https://www.galaxus.fr/en/s2/product/bamix-swissline-hand-blender-31434884 | https://cdn.couteaux-du-chef.fr/77592-large750new/bamix-mixeur-plongeant-m200-swiss-line-argent.jpg (visuel fabricant via revendeur) | bamix-swissline-m200.webp |
 
 Vérification des caractéristiques et prix indicatifs : 21 décembre 2026, fiches revendeurs/fabricants ci-dessus. Photo d'ambiance fond-mixeur-plongeant.webp : velouté de courge (https://www.leptitmarais.fr/photos-d2e4/m/veloute-de-courge-et-lentilles-corail-une-soupe-douce-pour-l-hiver-1200.webp, 1200x800, droits à confirmer via flux affiliés).
+
+## Machine à café grain silencieuse
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Philips Série 4400 LatteGo EP4446/70 | https://www.maxicoffee.com/expresso-broyeur-philips-silentbrew-ep444670-lattego-silver-p-180783.html | https://www.maxicoffee.com/on/demandware.static/-/Sites-default-catalog/default/dw1e158f1e/images/long/files/philips_ep4446_70_1/media/philips_ep4446_70_1.jpg (visuel fabricant via revendeur) | philips-4400-lattego-ep4446-70.webp |
+| Philips Série 5500 LatteGo EP5547/90 | https://www.maxicoffee.com/expresso-broyeur-philips-silentbrew-ep5547-90-lattego-noir-chromee-p-180803.html | https://img.kavosdraugas.lt/29e344ed-9edc-47fd-b599-8034421b24a6/1000x1000/ep5547-905png.jpg (visuel fabricant via revendeur) | philips-5500-lattego-ep5547-90.webp |
+| Melitta CI Touch F630-101 | https://www.melitta.fr/machine-a-expresso-automatique-ci-touch/6761410-fr | https://img.kavosdraugas.lt/719a3d36-3d8d-4b4d-babf-ea68527d491d/800x800/touch3jpg.webp (visuel fabricant via revendeur) | melitta-ci-touch-f630-101.webp |
+
+Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fiches fabricants/revendeurs (Philips, Melitta, MaxiCoffee, Fnac, Darty). Philips 3300 et JURA E8 : photos déjà au catalogue. De'Longhi écartées de cette page : broyeurs mesurés autour de 70 dB par des tests tiers, pas silencieuses.
