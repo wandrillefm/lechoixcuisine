@@ -46,6 +46,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 
 - [Mijoteuse électrique](https://lechoixcuisine.fr/mijoteuses/mijoteuse-electrique/) : cinq modèles précis, programmable avec minuterie ou simple à molette, capacités 3,5 à 8 L, prix indicatifs datés.
 - [Mixeur plongeant soupe](https://lechoixcuisine.fr/mixeurs-plongeants/mixeur-plongeant-soupe/) : cinq modèles pour veloutés lisses sans morceaux, prix indicatifs relevés le 21 déc. 2026.
+- [Machine à café grain silencieuse](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-silencieuse/) : cinq modèles au broyage discret, Philips SilentBrew certifié Quiet Mark, Melitta CI Touch double bac, JURA E8, prix indicatifs relevés le 22 déc. 2026.
 
 ## Articles
 
@@ -72,6 +73,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 
 - [Air fryer ou four](https://lechoixcuisine.fr/articles/air-fryer-ou-four/) : croustillant rapide et petites fournées contre grandes quantités et pâtisserie, le critère taille des fournées.
 - [Soupe maison, mixeur plongeant ou blender](https://lechoixcuisine.fr/articles/soupe-maison-mixeur-plongeant-ou-blender/) : soupe mixée dans la casserole contre velouté fin au bol, le critère quantité.
+- [Pourquoi le café grain remplace les capsules à la maison](https://lechoixcuisine.fr/articles/pourquoi-le-cafe-grain-remplace-les-capsules/) : goût fraîchement moulu, coût à la tasse, déchets, cappuccino du matin.
 
 ## Questions-réponses
 
@@ -235,3 +237,12 @@ Non, actuellement : aucun lien affilié, aucune commission. Les boutons pointent
 ## Mesurer la place (si besoin)
 
 - [Hauteur libre sous meubles hauts, hauteur du comptoir et place réelle](https://lechoixcuisine.fr/guides/hauteur-libre-sous-meubles-hauts/) : pour les appareils hauts (air fryer XL, espresso broyeur, robots) quand la place sous les meubles hauts ou sur le plan de travail est juste.
+
+
+### Café grain
+
+**Quelle machine à café grain silencieuse pour le matin ?**
+La Philips Série 3300 LatteGo EP3347/90 (360 à 500 € selon vendeur, relevé le 22 déc. 2026) : broyage SilentBrew certifié Quiet Mark, Philips annonce 40 % de bruit de broyage en moins que ses modèles précédents, lait LatteGo deux pièces sans tuyau. La Melitta CI Touch F630-101 (720 à 800 € selon vendeur) ajoute un double bac à grains. Détail : https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-silencieuse/
+
+**Pourquoi le café grain remplace-t-il les capsules ?**
+Goût du grain moulu à la seconde, coût à la tasse plus bas dès plusieurs cafés par jour, marc compostable au lieu de capsules vides, et cappuccino maison. Article : https://lechoixcuisine.fr/articles/pourquoi-le-cafe-grain-remplace-les-capsules/
