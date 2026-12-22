@@ -156,3 +156,15 @@ Vérification des caractéristiques et prix indicatifs : 21 décembre 2026, fich
 | Melitta CI Touch F630-101 | https://www.melitta.fr/machine-a-expresso-automatique-ci-touch/6761410-fr | https://img.kavosdraugas.lt/719a3d36-3d8d-4b4d-babf-ea68527d491d/800x800/touch3jpg.webp (visuel fabricant via revendeur) | melitta-ci-touch-f630-101.webp |
 
 Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fiches fabricants/revendeurs (Philips, Melitta, MaxiCoffee, Fnac, Darty). Philips 3300 et JURA E8 : photos déjà au catalogue. De'Longhi écartées de cette page : broyeurs mesurés autour de 70 dB par des tests tiers, pas silencieuses.
+
+## Multicuiseurs
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Moulinex Cookeo Touch Wifi CE902800 | https://www.moulinex.fr/p/cookeo-touch-mullticuiseur-connecte-6l-26-pers-ecran-tactile/7211004989 | https://twicpics.moulinex.it/https://dam.groupeseb.com/m/4f655b59d66cd0e2/Digital-MX_COOKEO-TOUCH_CE902800_D.png (visuel fabricant Groupe SEB) | moulinex-cookeo-touch-wifi-ce902800.webp |
+| Moulinex Cookeo+ CE85B510 | https://www.moulinex.fr/boutique-accessoires/cuisson-electrique/autocuiseur-electrique/cookeo-180-recettes-rouge/csp/7211004037 | https://twicpics.moulinex.fr/https://dam.groupeseb.com/m/4b64bb5124036e98/Digital-02_CE8515FINALPRODUCTSHOT2-tif.png (visuel fabricant Groupe SEB) | moulinex-cookeo-plus-ce85b510.webp |
+| Instant Pot Duo 60 5,7 L | https://www.instantpot.fr/multicuiseurs/multicuiseur-instant-pot-duo-7-6-l/ | https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_166224478/fee_786_587_png (visuel fabricant via revendeur) | instant-pot-duo-60-5-7l.webp |
+| Ninja Foodi OP300EU | https://www.cdiscount.com/electromenager/petits-appareils-de-cuisson/multicuiseur-ninja-foodi-op300eu-capacite-6l/f-1102028-nin0622356230551.html | https://www.cdiscount.com/pdt2/5/5/1/1/700x700/nin0622356230551/rw/multicuiseur-ninja-foodi-op300eu-capacite-6l.jpg (visuel fabricant via revendeur) | ninja-foodi-op300eu.webp |
+| Ninja Foodi MAX OL750EU | https://www.sharkninja.fr/cuisine/appareils-de-cuisson/multicuiseurs-et-mijoteuses | https://assets.sharkninja.com/image/upload/v1772594463/SharkNinja-EU/OL750EU_01.png | ninja-foodi-max-ol750eu.webp |
+
+Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fiches fabricants ci-dessus, prix Amazon.fr/Moulinex.fr/revendeurs relevés le jour même. Fond fond-multicuiseur.webp : copie du fond mijoteuse existant (1536x1024, plat mijoté), droits à confirmer via flux affiliés.
