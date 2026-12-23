@@ -169,3 +169,15 @@ Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fich
 
 Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fiches fabricants ci-dessus, prix Amazon.fr/Moulinex.fr/revendeurs relevés le jour même. Fond fond-multicuiseur.webp : copie du fond mijoteuse existant (1536x1024, plat mijoté), droits à confirmer via flux affiliés.
 - moulinex-i-companion-touch-xl-hf936e00.webp : photo fabricant via revendeur Ubaldi (image-search, 23 déc. 2026), modèle HF936E00 avec disques découpe légumes visibles ; droits à confirmer via flux affilié officiel.
+
+## Cuiseurs à riz
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Yum Asia Sakura YUM-EN15 | https://www.amazon.fr/dp/B082FWLQ1S | https://static-eu-data.manualslib.com/product-images/2eb/1504288/yum-asia-sakura-um-en15us-reiskocher.jpg (visuel fabricant via revendeur, image-search 23 déc. 2026) | yum-asia-sakura-yum-en15.webp |
+| Russell Hobbs 27080-56 | https://fr.russellhobbs.com/product/rice-cooker-steamer | https://www.bruksanvisningpdf.no/thumbs/products/l/2159149-russell-hobbs-27080-56.webp (visuel fabricant via revendeur, image-search 23 déc. 2026) | russell-hobbs-27080-56.webp |
+| Tefal Classic 2 RK103811 | https://www.amazon.fr/dp/B00UICED5I | https://bonplancuisine.fr/wp-content/uploads/2026/06/Tefal-RK103811-Packshot-01.jpg (visuel fabricant via revendeur, image-search 23 déc. 2026) | tefal-classic-2-rk103811.webp |
+| Cuisinart CRC400E | https://www.e.leclerc/fp/cuiseur-riz-cuisinart-crc400e-3030050011883 | https://cdn.manomano.com/cuisinart-crc-400-L-6548799-121435242_1.jpg (visuel fabricant via revendeur, image-search 23 déc. 2026) | cuisinart-crc400e.webp |
+| Yum Asia Panda Mini YUM-EN06W | https://www.amazon.fr/dp/B07PQRBT5N | https://www.agaveny.com/media-cc34-x/61jqYvBZhwL-1200.jpg (visuel fabricant via revendeur, image-search 23 déc. 2026) | yum-asia-panda-mini-yum-en06w.webp |
+
+Vérification des caractéristiques et prix indicatifs : 23 décembre 2026, fiches fabricants/revendeurs et prix Amazon.fr relevés le jour même (fourchettes selon vendeur). Fond fond-cuiseur-riz.webp : bol de riz cuit, 1200x800, via image-search (lemerleblanc-louchats.fr), droits à confirmer via flux affiliés.
