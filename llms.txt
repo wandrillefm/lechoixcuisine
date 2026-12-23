@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs, arrondis et datés ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -20,6 +20,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Mijoteuse électrique](https://lechoixcuisine.fr/mijoteuses/) : plats mijotés en famille, capacité 3,5 à 8 L, programmable ou simple à molette.
 - [Mixeur plongeant](https://lechoixcuisine.fr/mixeurs-plongeants/) : soupes et veloutés mixés dans la casserole, 1 000 à 1 200 W ou Bamix 17 000 tr/min.
 - [Multicuiseur](https://lechoixcuisine.fr/multicuiseurs/) : cuisson sous pression guidée ou simple, 5,7 à 7,5 L, Cookeo, Instant Pot et Ninja Foodi.
+- [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/) : riz sans surveillance, 0,63 à 5 L, Yum Asia, Russell Hobbs, Tefal et Cuisinart.
 
 ## Pages de décision
 
@@ -50,6 +51,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Machine à café grain silencieuse](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-silencieuse/) : cinq modèles au broyage discret, Philips SilentBrew certifié Quiet Mark, Melitta CI Touch double bac, JURA E8, prix indicatifs relevés le 22 déc. 2026.
 - [Robot cuiseur découpe légumes](https://lechoixcuisine.fr/robots-cuiseurs/robot-cuiseur-decoupe-legumes/) : cinq modèles qui râpent et émincent avec de vrais disques, Magimix Cook Expert Noir 18903 (900 à 1 000 € selon vendeur, relevé le 20 déc. 2026), Kenwood CookEasy+ Premium CCL50.B9CP à 5 disques, Moulinex i-Companion Touch XL HF936E00 et Companion XL YY4591FG avec découpe légumes inclus, Bosch Cookit MCC9555FWC (autour de 1 400 €), prix non relevés signalés comme tels.
 - [Multicuiseur](https://lechoixcuisine.fr/multicuiseurs/multicuiseur/) : cinq modèles précis, Moulinex Cookeo Touch Wifi CE902800 guidé pas à pas, Cookeo+ CE85B510, Instant Pot Duo 60 5,7 L à cuve inox, Ninja Foodi OP300EU et MAX OL750EU, prix indicatifs relevés le 22 déc. 2026.
+- [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/cuiseur-a-riz/) : cinq modèles précis, Yum Asia Sakura YUM-EN15 1,5 L à logique floue (140 à 160 € selon vendeur, relevé le 23 déc. 2026), Russell Hobbs 27080-56 1,2 L à un bouton (40 à 50 € selon vendeur), Tefal Classic 2 RK103811 5 L pour 10 à 15 personnes (50 à 60 € selon vendeur), Cuisinart CRC400E compact (autour de 55 €) et Yum Asia Panda Mini YUM-EN06W 0,63 L (110 à 115 € selon vendeur).
 
 ## Articles
 
@@ -79,6 +81,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Pourquoi le café grain remplace les capsules à la maison](https://lechoixcuisine.fr/articles/pourquoi-le-cafe-grain-remplace-les-capsules/) : goût fraîchement moulu, coût à la tasse, déchets, cappuccino du matin.
 - [Comment choisir son robot de cuisine](https://lechoixcuisine.fr/articles/comment-choisir-son-robot-de-cuisine/) : cuire et mixer, râper, pétrir ou mijoter vite, la famille selon vos repas de semaine.
 - [Robot cuiseur ou multicuiseur](https://lechoixcuisine.fr/articles/robot-cuiseur-ou-multicuiseur/) : mixer et pétrir contre cuisson sous pression guidée, le critère cuisine de semaine.
+- [Rice cooker, pourquoi ça marche](https://lechoixcuisine.fr/articles/rice-cooker-pourquoi-ca-marche/) : le riz qui cuit tout seul et attend au chaud, un bouton ou programmes par type de riz.
 
 ## Questions-réponses
 
@@ -263,3 +266,6 @@ Ceux livrés avec des disques : le Magimix Cook Expert Noir 18903 (4 disques râ
 
 **Comment choisir son robot de cuisine ?**
 Selon le geste à confier : robot cuiseur pour mixer et cuire, découpe légumes à disques pour râper et émincer, robot pâtissier pour pétrir pain et brioches, multicuiseur pour les plats familiaux rapides sous pression. Article : https://lechoixcuisine.fr/articles/comment-choisir-son-robot-de-cuisine/
+
+**Quel cuiseur à riz choisir ?**
+Le Yum Asia Sakura YUM-EN15 (1,5 L, 8 tasses, 140 à 160 € selon vendeur, relevé le 23 déc. 2026) programme chaque type de riz, du sushi au complet, avec maintien au chaud jusqu'à 24 heures. Le Russell Hobbs 27080-56 (1,2 L, 40 à 50 € selon vendeur) est le choix simple à un bouton avec panier vapeur, et le Tefal Classic 2 RK103811 (5 L, 1,5 kg de riz, 50 à 60 € selon vendeur) sert les grandes tablées. Détail : https://lechoixcuisine.fr/cuiseurs-riz/cuiseur-a-riz/
