@@ -168,3 +168,4 @@ Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fich
 | Ninja Foodi MAX OL750EU | https://www.sharkninja.fr/cuisine/appareils-de-cuisson/multicuiseurs-et-mijoteuses | https://assets.sharkninja.com/image/upload/v1772594463/SharkNinja-EU/OL750EU_01.png | ninja-foodi-max-ol750eu.webp |
 
 Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fiches fabricants ci-dessus, prix Amazon.fr/Moulinex.fr/revendeurs relevés le jour même. Fond fond-multicuiseur.webp : copie du fond mijoteuse existant (1536x1024, plat mijoté), droits à confirmer via flux affiliés.
+- moulinex-i-companion-touch-xl-hf936e00.webp : photo fabricant via revendeur Ubaldi (image-search, 23 déc. 2026), modèle HF936E00 avec disques découpe légumes visibles ; droits à confirmer via flux affilié officiel.
