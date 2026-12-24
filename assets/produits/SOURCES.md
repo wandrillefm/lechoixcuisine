@@ -181,3 +181,15 @@ Vérification des caractéristiques et prix indicatifs : 22 décembre 2026, fich
 | Yum Asia Panda Mini YUM-EN06W | https://www.amazon.fr/dp/B07PQRBT5N | https://www.agaveny.com/media-cc34-x/61jqYvBZhwL-1200.jpg (visuel fabricant via revendeur, image-search 23 déc. 2026) | yum-asia-panda-mini-yum-en06w.webp |
 
 Vérification des caractéristiques et prix indicatifs : 23 décembre 2026, fiches fabricants/revendeurs et prix Amazon.fr relevés le jour même (fourchettes selon vendeur). Fond fond-cuiseur-riz.webp : bol de riz cuit, 1200x800, via image-search (lemerleblanc-louchats.fr), droits à confirmer via flux affiliés.
+
+## Bouilloires
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Bosch TWK7203 | https://meilleurtest.fr/comparatif-bouilloire-a-temperature-reglable/ | https://cdn.greenweez.com/products/0BOSC1356/bosch-twk7203-bouilloire-electrique-programmable-noir-et-inox_0.jpg (visuel fabricant via revendeur, image-search 24 déc. 2026) | bosch-twk7203.webp |
+| Moulinex Morning BY2M0B10 | https://www.moulinex.fr/p/bouilloire-morning-17-l-gris-chaud/7211419024 | https://www.demarq-online.com/media/catalog/product/cache/d9f9390ecca872dcc5da43d7cdf2c7d4/b/y/by2m0b101.jpg (visuel fabricant via revendeur, image-search 24 déc. 2026) | moulinex-morning-by2m0b10.webp |
+| Smeg KLF03PGEU | https://www.fnac.com/Smeg-50-s-Style-KLF03PGEU-Bouilloire-1-7-litres-2-4-kWatt-vert-pastel/a11228965/w-4 | https://media.but.fr/images_produits/produit-xxl/8017709227975_F.jpg (visuel fabricant via revendeur, image-search 24 déc. 2026) | smeg-klf03pgeu.webp |
+| Russell Hobbs Textures Plus 22591-70 | https://fr.russellhobbs.com/product/textures-plus-kettle-22591-70 | https://www.asde7.fr/photos-d66e-x/31SZY1JP2BL-800.jpg (visuel fabricant via revendeur, image-search 24 déc. 2026) | russell-hobbs-textures-plus-22591-70.webp |
+| Russell Hobbs Classic Glass 26080-70 | https://www.amazon.fr/dp/B08DL21NGZ | https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173166324/fee_786_587_png (visuel fabricant via revendeur, image-search 24 déc. 2026) | russell-hobbs-classic-glass-26080-70.webp |
+
+Vérification des caractéristiques : 24 décembre 2026, fiches fabricants/revendeurs ci-dessus. Prix indicatifs : Bosch et Russell Hobbs Textures Plus relevés le 17 décembre 2026 (pages FR datées), autres modèles le 24 décembre 2026. Fond fond-bouilloire.webp : théière en fonte et tasses de thé, 1536x1025 recadré 1200x800, via image-search (paris-store.com), droits à confirmer via flux affiliés.
