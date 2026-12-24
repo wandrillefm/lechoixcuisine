@@ -51,6 +51,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Machine à café grain silencieuse](https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-silencieuse/) : cinq modèles au broyage discret, Philips SilentBrew certifié Quiet Mark, Melitta CI Touch double bac, JURA E8, prix indicatifs relevés le 22 déc. 2026.
 - [Robot cuiseur découpe légumes](https://lechoixcuisine.fr/robots-cuiseurs/robot-cuiseur-decoupe-legumes/) : cinq modèles qui râpent et émincent avec de vrais disques, Magimix Cook Expert Noir 18903 (900 à 1 000 € selon vendeur, relevé le 20 déc. 2026), Kenwood CookEasy+ Premium CCL50.B9CP à 5 disques, Moulinex i-Companion Touch XL HF936E00 et Companion XL YY4591FG avec découpe légumes inclus, Bosch Cookit MCC9555FWC (autour de 1 400 €), prix non relevés signalés comme tels.
 - [Multicuiseur](https://lechoixcuisine.fr/multicuiseurs/multicuiseur/) : cinq modèles précis, Moulinex Cookeo Touch Wifi CE902800 guidé pas à pas, Cookeo+ CE85B510, Instant Pot Duo 60 5,7 L à cuve inox, Ninja Foodi OP300EU et MAX OL750EU, prix indicatifs relevés le 22 déc. 2026.
+- [Four à pizza électrique maison](https://lechoixcuisine.fr/fours-pizza/four-a-pizza-electrique-maison/) : cinq modèles précis, Ooni Volt 2 jusqu'à 450 °C (autour de 590 €, relevé le 24 déc. 2026), Sage Smart Oven Pizzaiolo SPZ820BSS4EEU1 sole et voûte réglables (600 à 720 € selon vendeur), Ariete Pizza in 4 minuti 909 petit four à ranger (75 à 95 € selon vendeur), G3 Ferrari Delizia G10006 (95 à 100 € selon vendeur) et Unold Luigi 68816 (195 à 215 € selon vendeur).
 - [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/cuiseur-a-riz/) : cinq modèles précis, Yum Asia Sakura YUM-EN15 1,5 L à logique floue (140 à 160 € selon vendeur, relevé le 23 déc. 2026), Russell Hobbs 27080-56 1,2 L à un bouton (40 à 50 € selon vendeur), Tefal Classic 2 RK103811 5 L pour 10 à 15 personnes (50 à 60 € selon vendeur), Cuisinart CRC400E compact (autour de 55 €) et Yum Asia Panda Mini YUM-EN06W 0,63 L (110 à 115 € selon vendeur).
 
 ## Articles
@@ -82,6 +83,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Comment choisir son robot de cuisine](https://lechoixcuisine.fr/articles/comment-choisir-son-robot-de-cuisine/) : cuire et mixer, râper, pétrir ou mijoter vite, la famille selon vos repas de semaine.
 - [Robot cuiseur ou multicuiseur](https://lechoixcuisine.fr/articles/robot-cuiseur-ou-multicuiseur/) : mixer et pétrir contre cuisson sous pression guidée, le critère cuisine de semaine.
 - [Rice cooker, pourquoi ça marche](https://lechoixcuisine.fr/articles/rice-cooker-pourquoi-ca-marche/) : le riz qui cuit tout seul et attend au chaud, un bouton ou programmes par type de riz.
+- [Four à pizza électrique à la maison](https://lechoixcuisine.fr/articles/four-a-pizza-electrique-a-la-maison/) : pierre très chaude, petite coque à ranger ou four de comptoir selon la fréquence.
 
 ## Questions-réponses
 
@@ -269,3 +271,6 @@ Selon le geste à confier : robot cuiseur pour mixer et cuire, découpe légumes
 
 **Quel cuiseur à riz choisir ?**
 Le Yum Asia Sakura YUM-EN15 (1,5 L, 8 tasses, 140 à 160 € selon vendeur, relevé le 23 déc. 2026) programme chaque type de riz, du sushi au complet, avec maintien au chaud jusqu'à 24 heures. Le Russell Hobbs 27080-56 (1,2 L, 40 à 50 € selon vendeur) est le choix simple à un bouton avec panier vapeur, et le Tefal Classic 2 RK103811 (5 L, 1,5 kg de riz, 50 à 60 € selon vendeur) sert les grandes tablées. Détail : https://lechoixcuisine.fr/cuiseurs-riz/cuiseur-a-riz/
+
+**Quel four à pizza électrique pour la maison ?**
+L'Ooni Volt 2 monte à 450 °C pour une pizza de 30 cm (autour de 590 €, relevé le 24 déc. 2026). L'Ariete Pizza in 4 minuti 909 (400 °C, 75 à 95 € selon vendeur) est le petit four léger à ranger, et le Sage Smart Oven Pizzaiolo SPZ820BSS4EEU1 (600 à 720 € selon vendeur) règle sole et voûte séparément. Détail : https://lechoixcuisine.fr/fours-pizza/four-a-pizza-electrique-maison/
