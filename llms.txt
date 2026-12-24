@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue, bouilloires électriques simples ou à température réglable et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs, arrondis et datés ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -21,6 +21,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Mixeur plongeant](https://lechoixcuisine.fr/mixeurs-plongeants/) : soupes et veloutés mixés dans la casserole, 1 000 à 1 200 W ou Bamix 17 000 tr/min.
 - [Multicuiseur](https://lechoixcuisine.fr/multicuiseurs/) : cuisson sous pression guidée ou simple, 5,7 à 7,5 L, Cookeo, Instant Pot et Ninja Foodi.
 - [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/) : riz sans surveillance, 0,63 à 5 L, Yum Asia, Russell Hobbs, Tefal et Cuisinart.
+- [Bouilloire électrique](https://lechoixcuisine.fr/bouilloires/) : thé et infusions, 1,7 L, température réglable ou simple, Bosch, Moulinex, Smeg et Russell Hobbs.
 
 ## Pages de décision
 
@@ -52,6 +53,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Robot cuiseur découpe légumes](https://lechoixcuisine.fr/robots-cuiseurs/robot-cuiseur-decoupe-legumes/) : cinq modèles qui râpent et émincent avec de vrais disques, Magimix Cook Expert Noir 18903 (900 à 1 000 € selon vendeur, relevé le 20 déc. 2026), Kenwood CookEasy+ Premium CCL50.B9CP à 5 disques, Moulinex i-Companion Touch XL HF936E00 et Companion XL YY4591FG avec découpe légumes inclus, Bosch Cookit MCC9555FWC (autour de 1 400 €), prix non relevés signalés comme tels.
 - [Multicuiseur](https://lechoixcuisine.fr/multicuiseurs/multicuiseur/) : cinq modèles précis, Moulinex Cookeo Touch Wifi CE902800 guidé pas à pas, Cookeo+ CE85B510, Instant Pot Duo 60 5,7 L à cuve inox, Ninja Foodi OP300EU et MAX OL750EU, prix indicatifs relevés le 22 déc. 2026.
 - [Four à pizza électrique maison](https://lechoixcuisine.fr/fours-pizza/four-a-pizza-electrique-maison/) : cinq modèles précis, Ooni Volt 2 jusqu'à 450 °C (autour de 590 €, relevé le 24 déc. 2026), Sage Smart Oven Pizzaiolo SPZ820BSS4EEU1 sole et voûte réglables (600 à 720 € selon vendeur), Ariete Pizza in 4 minuti 909 petit four à ranger (75 à 95 € selon vendeur), G3 Ferrari Delizia G10006 (95 à 100 € selon vendeur) et Unold Luigi 68816 (195 à 215 € selon vendeur).
+- [Bouilloire électrique](https://lechoixcuisine.fr/bouilloires/bouilloire-electrique/) : cinq modèles précis de 1,7 L, Bosch TWK7203 à température réglable 70 °C à ébullition (78 à 86 € selon vendeur, relevé le 17 déc. 2026), Moulinex Morning BY2M0B10 familiale réparable 15 ans (30 à 35 € selon vendeur, relevé le 24 déc. 2026), Smeg KLF03PGEU rétro vert d'eau (autour de 180 €), Russell Hobbs Textures Plus 22591-70 petit budget (18 à 29 € selon vendeur, relevé le 17 déc. 2026) et Russell Hobbs Classic Glass 26080-70 en verre (autour de 41 €).
 - [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/cuiseur-a-riz/) : cinq modèles précis, Yum Asia Sakura YUM-EN15 1,5 L à logique floue (140 à 160 € selon vendeur, relevé le 23 déc. 2026), Russell Hobbs 27080-56 1,2 L à un bouton (40 à 50 € selon vendeur), Tefal Classic 2 RK103811 5 L pour 10 à 15 personnes (50 à 60 € selon vendeur), Cuisinart CRC400E compact (autour de 55 €) et Yum Asia Panda Mini YUM-EN06W 0,63 L (110 à 115 € selon vendeur).
 
 ## Articles
@@ -84,6 +86,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Robot cuiseur ou multicuiseur](https://lechoixcuisine.fr/articles/robot-cuiseur-ou-multicuiseur/) : mixer et pétrir contre cuisson sous pression guidée, le critère cuisine de semaine.
 - [Rice cooker, pourquoi ça marche](https://lechoixcuisine.fr/articles/rice-cooker-pourquoi-ca-marche/) : le riz qui cuit tout seul et attend au chaud, un bouton ou programmes par type de riz.
 - [Four à pizza électrique à la maison](https://lechoixcuisine.fr/articles/four-a-pizza-electrique-a-la-maison/) : pierre très chaude, petite coque à ranger ou four de comptoir selon la fréquence.
+- [Bouilloire ou casserole, le thé et les infusions en hiver](https://lechoixcuisine.fr/articles/bouilloire-ou-casserole/) : vitesse, température de l'eau et quantité juste pour les tasses d'hiver.
 
 ## Questions-réponses
 
@@ -274,3 +277,9 @@ Le Yum Asia Sakura YUM-EN15 (1,5 L, 8 tasses, 140 à 160 € selon vendeur, rele
 
 **Quel four à pizza électrique pour la maison ?**
 L'Ooni Volt 2 monte à 450 °C pour une pizza de 30 cm (autour de 590 €, relevé le 24 déc. 2026). L'Ariete Pizza in 4 minuti 909 (400 °C, 75 à 95 € selon vendeur) est le petit four léger à ranger, et le Sage Smart Oven Pizzaiolo SPZ820BSS4EEU1 (600 à 720 € selon vendeur) règle sole et voûte séparément. Détail : https://lechoixcuisine.fr/fours-pizza/four-a-pizza-electrique-maison/
+
+**Quelle bouilloire électrique pour le thé ?**
+La Bosch TWK7203 (1,7 L, 7 réglages de 70 °C à l'ébullition, maintien au chaud 30 minutes, 78 à 86 € selon vendeur, relevé le 17 déc. 2026) respecte les thés délicats. La Moulinex Morning BY2M0B10 (1,7 L, 2 400 W, 30 à 35 € selon vendeur, relevé le 24 déc. 2026) est le choix simple et réparable pour la famille, et la Russell Hobbs Textures Plus 22591-70 (18 à 29 € selon vendeur) le petit budget à ébullition rapide. Détail : https://lechoixcuisine.fr/bouilloires/bouilloire-electrique/
+
+**Bouilloire ou casserole pour les infusions ?**
+La bouilloire électrique chauffe plus vite, s'arrête seule et, à température réglable, évite l'amertume des thés délicats ; la casserole garde l'avantage pour les grandes quantités et les infusions de plantes à feu doux. Article : https://lechoixcuisine.fr/articles/bouilloire-ou-casserole/
