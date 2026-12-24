@@ -258,6 +258,7 @@ html.js .reveal.visible{opacity:1;transform:none}
 .fond-mixeur-plongeant{background-image:url('fond-mixeur-plongeant.webp')}
 .fond-multicuiseur{background-image:url('fond-multicuiseur.webp')}
 .fond-cuiseur-riz{background-image:url('fond-cuiseur-riz.webp')}
+.fond-bouilloire{background-image:url('fond-bouilloire.webp')}
 .fond-guides{background-image:url('cuisine-hero.webp')}
 @media(max-width:720px){.page-head{padding:1.6rem 1.2rem 1rem}.page-head::before{background:linear-gradient(180deg,rgba(251,247,241,.95) 0%,rgba(251,247,241,.87) 55%,rgba(251,247,241,.62) 100%)}.logo-mark{width:32px;height:32px}}
 
