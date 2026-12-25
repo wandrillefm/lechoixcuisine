@@ -345,3 +345,14 @@ img{max-width:100%}
   .top3-table{min-width:560px}
   .more-products>summary{display:block;text-align:center}
 }
+
+/* 2026-12-25 : hero accueil compact + sections éditoriales */
+.hero-photo{min-height:0}
+.hero-photo>img{object-position:center 62%}
+.hero-card{max-width:620px;margin:4.5rem 0 4.5rem 6vw}
+.hero-card h1{margin:.4rem 0 .8rem}
+.editorial{max-width:820px;padding-top:2.2rem;padding-bottom:1rem}
+.editorial h2{margin-bottom:1rem}
+.editorial p{line-height:1.65;margin:0 0 1rem}
+.editorial h3{margin:1.6rem 0 .5rem}
+@media(max-width:720px){.hero-photo{background:#fff;padding:1rem}.hero-photo>img{display:none}.hero-card{margin:0;max-width:none;padding:1.4rem 1.1rem}}
