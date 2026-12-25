@@ -193,3 +193,12 @@ Vérification des caractéristiques et prix indicatifs : 23 décembre 2026, fich
 | Russell Hobbs Classic Glass 26080-70 | https://www.amazon.fr/dp/B08DL21NGZ | https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173166324/fee_786_587_png (visuel fabricant via revendeur, image-search 24 déc. 2026) | russell-hobbs-classic-glass-26080-70.webp |
 
 Vérification des caractéristiques : 24 décembre 2026, fiches fabricants/revendeurs ci-dessus. Prix indicatifs : Bosch et Russell Hobbs Textures Plus relevés le 17 décembre 2026 (pages FR datées), autres modèles le 24 décembre 2026. Fond fond-bouilloire.webp : théière en fonte et tasses de thé, 1536x1025 recadré 1200x800, via image-search (paris-store.com), droits à confirmer via flux affiliés.
+
+## Robot pâtissier double bol (25 déc. 2026)
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Kenwood Titanium Chef Pâtissier XL KWL90.004SI | https://www.kenwoodworld.com/fr-fr/c/robots-patissiers-multifonction?page=2 | https://i.ebayimg.com/images/g/xIsAAeSwHrxq83yC/s-l1600.jpg (visuel fabricant via revendeur, image-search 25 déc. 2026) | kenwood-titanium-chef-patissier-xl-kwl90-004si.webp |
+| Bosch Série 6 MUMS6ZS18 | https://media3.bsh-group.com/Documents/specsheet/et-EE/MUMS6ZS18.pdf | https://cdn.netzshopping.de/productimages/1/W/W/B0F1TSFWW1.jpg (visuel fabricant via revendeur, image-search 25 déc. 2026) | bosch-serie-6-mums6zs18.webp |
+
+Vérification des caractéristiques : 25 décembre 2026, fiches fabricants/revendeurs ci-dessus. Prix indicatifs : Bosch MUMS6ZS18 599 à 620 € et Kenwood KWL90.004SI 606 à 800 € relevés le 25 décembre 2026 ; autres modèles prix du 20 décembre 2026 inchangés. Droits des images à confirmer via flux affiliés.
