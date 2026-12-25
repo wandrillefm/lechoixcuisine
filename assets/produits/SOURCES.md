@@ -202,3 +202,15 @@ Vérification des caractéristiques : 24 décembre 2026, fiches fabricants/reven
 | Bosch Série 6 MUMS6ZS18 | https://media3.bsh-group.com/Documents/specsheet/et-EE/MUMS6ZS18.pdf | https://cdn.netzshopping.de/productimages/1/W/W/B0F1TSFWW1.jpg (visuel fabricant via revendeur, image-search 25 déc. 2026) | bosch-serie-6-mums6zs18.webp |
 
 Vérification des caractéristiques : 25 décembre 2026, fiches fabricants/revendeurs ci-dessus. Prix indicatifs : Bosch MUMS6ZS18 599 à 620 € et Kenwood KWL90.004SI 606 à 800 € relevés le 25 décembre 2026 ; autres modèles prix du 20 décembre 2026 inchangés. Droits des images à confirmer via flux affiliés.
+
+## Machines à pain (25 déc. 2026)
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| Moulinex Pain & Délices OW240E30 | https://martinique.darty-dom.com/p/moulinex-ow240e30-pain-et-delice-1kg | https://martinique.darty-dom.com/thumbnails/product/4/4783/square/900/machine-a-pain_4783.jpg (visuel fabricant via revendeur, image-search 25 déc. 2026) | moulinex-pain-et-delices-ow240e30.webp |
+| Panasonic SD-YR2550SXE | https://ro.panasonic.com/panasonic-sd-yr2550-filtru-de-paine-31-programe-2-senzori-de-temperatura-cronometru-digital-3-marimi-de-paini-dozator-de-aditivi/ | https://ro.panasonic.com/wp-content/uploads/2022/07/SD-YR2550SXE_001.jpg (visuel fabricant, image-search 25 déc. 2026) | panasonic-sd-yr2550sxe.webp |
+| Moulinex Pain Doré OW210130 | https://www.amazon.fr/s?k=Moulinex+Pain+Dore+OW210130 | https://m.media-amazon.com/images/I/81-Kr+mikaL._AC_UL1000_.jpg (visuel fabricant via revendeur, image-search 25 déc. 2026) | moulinex-pain-dore-ow210130.webp |
+| Panasonic SD-R2530KXE | https://www.idealo.fr/prix/201712538/panasonic-sd-r2530kxe.html | https://cdn.idealo.com/folder/Product/201712/5/201712538/s4_produktbild_max/panasonic-sd-r2530kxe.jpg (visuel fabricant via revendeur, image-search 25 déc. 2026) | panasonic-sd-r2530kxe.webp |
+| Moulinex Home Bread Baguette OW610110 | https://www.carrefour.fr/p/machine-a-pain-moulinex-home-baguette-ow6101-1650w-blanc-gris-lcd-ecran-integre-3045385782216?s=2849 | https://media.carrefour.fr/medias/b373426afb71418abb493095683d5060/p_1500x1500/c3d254e13cf24dd18937068c4b7f847c_image.jpg (visuel fabricant via revendeur, image-search 25 déc. 2026) | moulinex-home-bread-baguette-ow610110.webp |
+
+Vérification des caractéristiques : 25 décembre 2026, fiches fabricants/revendeurs (Panasonic France, Moulinex via revendeurs, Fnac). Prix indicatifs : Moulinex Pain & Délices OW240E30 autour de 95 € relevé le 14 décembre 2026 (Amazon.fr), autres modèles relevés le 25 décembre 2026 (fourchettes selon vendeur). Fond fond-machine-pain.webp : pain maison tranché sur planche en bois, 1200x789 recadré 1200x800, via image-search (twimmcook.com), droits à confirmer via flux affiliés.
