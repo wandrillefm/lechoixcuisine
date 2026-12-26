@@ -1,8 +1,8 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue, bouilloires électriques simples ou à température réglable, machines à pain maison programmables et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi et daté, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue, bouilloires électriques simples ou à température réglable, machines à pain maison programmables et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi, et un lien Amazon.
 
-LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs, arrondis et  ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
+LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs et arrondis ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
 ## Rubriques
 
@@ -93,6 +93,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Bouilloire ou casserole, le thé et les infusions en hiver](https://lechoixcuisine.fr/articles/bouilloire-ou-casserole/) : vitesse, température de l'eau et quantité juste pour les tasses d'hiver.
 - [Pâtisserie maison, pourquoi les robots reviennent](https://lechoixcuisine.fr/articles/patisserie-maison-pourquoi-les-robots-reviennent/) : pain, brioche et gâteaux du dimanche, ce que le robot pâtissier change au quotidien.
 - [Pain maison, machine à pain ou robot pâtissier](https://lechoixcuisine.fr/articles/pain-maison-machine-a-pain-ou-robot-patissier/) : pain programmé la veille contre grosses fournées à façonner et cuire au four.
+
+- [Cuisiner pour la famille sans passer la soirée en cuisine](https://lechoixcuisine.fr/articles/cuisiner-pour-la-famille-sans-passer-la-soiree-en-cuisine/) : air fryer double zone, multicuiseur ou mijoteuse, l'appareil qui absorbe l'attente.
 
 ## Questions-réponses
 
