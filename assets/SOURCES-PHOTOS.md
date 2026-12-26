@@ -9,3 +9,4 @@ Photos réelles, aucune image générée par IA. Licence Pexels, consultées le 
 - `fond-espresso.webp` — Seljan Salimova, https://www.pexels.com/photo/stylish-kitchen-counter-with-green-espresso-machine-32206208/
 - `fond-cuiseur.webp` — Clément Proust, https://www.pexels.com/photo/cooking-pot-on-a-gas-stove-20682392/
 - `fond-blender.webp` — Yaroslav Shuraev, https://www.pexels.com/photo/8845082/
+- `fond-extracteur-jus.webp` — verre de jus d'orange et oranges sur table en bois, via image-search 26 déc. 2026 (https://www.spectroscopyonline.com/view/molecular-spectroscopy-workbench-2017-collection-0), droits à confirmer via flux affiliés.
