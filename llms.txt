@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue, bouilloires électriques simples ou à température réglable, machines à pain maison programmables et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue, bouilloires électriques simples ou à température réglable, machines à pain maison programmables, extracteurs de jus lent et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi, et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs et arrondis ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : wandrille.fm@gmail.com.
 
@@ -23,6 +23,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/) : riz sans surveillance, 0,63 à 5 L, Yum Asia, Russell Hobbs, Tefal et Cuisinart.
 - [Bouilloire électrique](https://lechoixcuisine.fr/bouilloires/) : thé et infusions, 1,7 L, température réglable ou simple, Bosch, Moulinex, Smeg et Russell Hobbs.
 - [Machine à pain maison](https://lechoixcuisine.fr/machines-pain/) : pain programmé la veille, brioche, sans gluten, yaourts ou baguettes, Moulinex et Panasonic.
+- [Extracteur de jus lent](https://lechoixcuisine.fr/extracteurs-jus/) : jus clair pressé à la vis, de 37 à 100 tr/min, Kuvings, Hurom, Moulinex, Bosch et Philips.
 
 ## Pages de décision
 
@@ -58,6 +59,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Robot pâtissier double bol](https://lechoixcuisine.fr/robots-patissiers/robot-patissier-double-bol/) : cinq modèles précis à deux bols, Kenwood Titanium Chef Baker KVC85.009SI 5 L et 3,5 L avec balance intégrée (500 à 630 € selon vendeur), Bosch Série 6 MUMS6ZS18 deux bols de 5,5 L (600 à 620 € selon vendeur), Kenwood Titanium Chef Baker XL KVL85.124SI 7 L et 5 L (600 à 720 € selon vendeur), KitchenAid Artisan 5KSM175PSEER 4,7 L et 3 L sans balance (450 à 550 € selon vendeur) et Kenwood Titanium Chef Pâtissier XL KWL90.004SI à bol chauffant EasyWarm (610 à 800 € selon vendeur).
 - [Bouilloire électrique](https://lechoixcuisine.fr/bouilloires/bouilloire-electrique/) : cinq modèles précis de 1,7 L, Bosch TWK7203 à température réglable 70 °C à ébullition (78 à 86 € selon vendeur), Moulinex Morning BY2M0B10 familiale réparable 15 ans (30 à 35 € selon vendeur), Smeg KLF03PGEU rétro vert d'eau (autour de 180 €), Russell Hobbs Textures Plus 22591-70 petit budget (18 à 29 € selon vendeur) et Russell Hobbs Classic Glass 26080-70 en verre (autour de 41 €).
 - [Machine à pain maison](https://lechoixcuisine.fr/machines-pain/machine-a-pain-maison/) : cinq modèles précis, Moulinex Pain & Délices OW240E30 20 programmes et yaourts maison (autour de 95 €), Panasonic SD-YR2550SXE 31 programmes à distributeurs de levure et graines (179 à 245 € selon vendeur), Moulinex Pain Doré OW210130 compacte (autour de 90 €), Panasonic SD-R2530KXE 30 programmes (185 à 189 € selon vendeur) et Moulinex Home Bread Baguette OW610110 pains jusqu\'à 1,5 kg et mini-baguettes (137 à 186 € selon vendeur).
+- [Meilleurs extracteurs de jus lent 2027](https://lechoixcuisine.fr/extracteurs-jus/meilleurs-extracteurs-de-jus-lent-2027/) : cinq modèles précis, Kuvings EVO820 48 tr/min goulotte 82 mm (400 à 540 € selon vendeur), Hurom H310A compact 37 à 43 tr/min (245 à 350 € selon vendeur), Moulinex Juice & Clean ZU420E10 filtre sorbet (110 à 180 € selon vendeur), Bosch VitaExtract MESM500W 55 tr/min (135 à 160 € selon vendeur) et Philips Viva HR1889/70 horizontal (110 à 150 € selon vendeur).
 - [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/cuiseur-a-riz/) : cinq modèles précis, Yum Asia Sakura YUM-EN15 1,5 L à logique floue (140 à 160 € selon vendeur), Russell Hobbs 27080-56 1,2 L à un bouton (40 à 50 € selon vendeur), Tefal Classic 2 RK103811 5 L pour 10 à 15 personnes (50 à 60 € selon vendeur), Cuisinart CRC400E compact (autour de 55 €) et Yum Asia Panda Mini YUM-EN06W 0,63 L (110 à 115 € selon vendeur).
 
 ## Articles
@@ -95,6 +97,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Pain maison, machine à pain ou robot pâtissier](https://lechoixcuisine.fr/articles/pain-maison-machine-a-pain-ou-robot-patissier/) : pain programmé la veille contre grosses fournées à façonner et cuire au four.
 
 - [Cuisiner pour la famille sans passer la soirée en cuisine](https://lechoixcuisine.fr/articles/cuisiner-pour-la-famille-sans-passer-la-soiree-en-cuisine/) : air fryer double zone, multicuiseur ou mijoteuse, l'appareil qui absorbe l'attente.
+
+- [Blender ou extracteur de jus](https://lechoixcuisine.fr/articles/blender-ou-extracteur-de-jus/) : smoothie épais avec les fibres contre jus clair pressé lentement.
 
 ## Questions-réponses
 
@@ -309,3 +313,9 @@ Un modèle à deux zones synchronisées : le Ninja DualZone MAX 9,5 L DZ400EU (d
 
 **Comment cuisiner pour la famille sans passer la soirée en cuisine ?**
 Confier l'attente à un appareil : air fryer double zone pour le plat et l'accompagnement en même temps, multicuiseur ou mijoteuse pour le plat qui mijote sans surveillance. Article : https://lechoixcuisine.fr/articles/cuisiner-pour-la-famille-sans-passer-la-soiree-en-cuisine/
+
+**Quels sont les meilleurs extracteurs de jus lent en 2027 ?**
+Le Kuvings EVO820 (48 tr/min, goulotte de 82 mm, moteur garanti 10 ans, 400 à 540 € selon vendeur) pour un jus presque quotidien, le Hurom H310A compact (37 à 43 tr/min, chambre de 220 ml, 245 à 350 € selon vendeur) pour un verre le matin, et le Moulinex Juice & Clean ZU420E10 (jusqu'à 80 tr/min, filtre sorbet, 110 à 180 € selon vendeur) pour débuter. Détail : https://lechoixcuisine.fr/extracteurs-jus/meilleurs-extracteurs-de-jus-lent-2027/
+
+**Blender ou extracteur de jus, que choisir ?**
+Le blender mixe tout, fibres comprises, pour des smoothies épais qui calent ; l'extracteur de jus lent presse à la vis et sépare les fibres pour un jus clair. Article : https://lechoixcuisine.fr/articles/blender-ou-extracteur-de-jus/
