@@ -1,6 +1,6 @@
 # LeChoixCuisine
 
-> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue, bouilloires électriques simples ou à température réglable, machines à pain maison programmables, extracteurs de jus lent et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi, et un lien Amazon.
+> Site éditorial français consacré au matériel de cuisine, petit et grand : machines à café grain avec broyeur, robots pâtissiers, robots cuiseurs, air fryers XL, fours à pizza électriques, blenders puissants, appareils à raclette, appareils à fondue électrique, crêpières électriques, gaufriers à plaques amovibles, sorbetières et turbines à glace, mijoteuses électriques, mixeurs plongeants pour soupes et veloutés, multicuiseurs sous pression guidés ou simples, cuiseurs à riz simples ou à logique floue, bouilloires électriques simples ou à température réglable, machines à pain maison programmables, extracteurs de jus lent, yaourtières et autres appareils du quotidien. Chaque page présente cinq modèles précis : les 3 modèles phares en premier avec un tableau de comparaison en un coup d'œil, les autres modèles dans un dépliant « Voir plus de produits », chacun avec une courte description, trois caractéristiques concrètes, un prix indicatif arrondi, et un lien Amazon.
 
 LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entre les mains. Les pages distinguent fiches techniques, manuels, tests de laboratoires ou de médias et avis d'acheteurs. Les prix affichés sont indicatifs et arrondis ; le tarif Amazon du moment fait foi. Le site ne contient actuellement aucun lien affilié et ne perçoit aucune commission. Langue : français. Contact : contact@lechoixcuisine.fr.
 
@@ -24,6 +24,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Bouilloire électrique](https://lechoixcuisine.fr/bouilloires/) : thé et infusions, 1,7 L, température réglable ou simple, Bosch, Moulinex, Smeg et Russell Hobbs.
 - [Machine à pain maison](https://lechoixcuisine.fr/machines-pain/) : pain programmé la veille, brioche, sans gluten, yaourts ou baguettes, Moulinex et Panasonic.
 - [Extracteur de jus lent](https://lechoixcuisine.fr/extracteurs-jus/) : jus clair pressé à la vis, de 37 à 100 tr/min, Kuvings, Hurom, Moulinex, Bosch et Philips.
+- [Yaourtière](https://lechoixcuisine.fr/yaourtieres/) : yaourts maison, fromage blanc et desserts végétaux, de 7 à 12 pots, SEB, Lagrange, Moulinex, Livoo et Severin.
 
 ## Pages de décision
 
@@ -61,6 +62,7 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Bouilloire électrique](https://lechoixcuisine.fr/bouilloires/bouilloire-electrique/) : cinq modèles précis de 1,7 L, Bosch TWK7203 à température réglable 70 °C à ébullition (78 à 86 € selon vendeur), Moulinex Morning BY2M0B10 familiale réparable 15 ans (30 à 35 € selon vendeur), Smeg KLF03PGEU rétro vert d'eau (autour de 180 €), Russell Hobbs Textures Plus 22591-70 petit budget (18 à 29 € selon vendeur) et Russell Hobbs Classic Glass 26080-70 en verre (autour de 41 €).
 - [Machine à pain maison](https://lechoixcuisine.fr/machines-pain/machine-a-pain-maison/) : cinq modèles précis, Moulinex Pain & Délices OW240E30 20 programmes et yaourts maison (autour de 95 €), Panasonic SD-YR2550SXE 31 programmes à distributeurs de levure et graines (179 à 245 € selon vendeur), Moulinex Pain Doré OW210130 compacte (autour de 90 €), Panasonic SD-R2530KXE 30 programmes (185 à 189 € selon vendeur) et Moulinex Home Bread Baguette OW610110 pains jusqu\'à 1,5 kg et mini-baguettes (137 à 186 € selon vendeur).
 - [Meilleurs extracteurs de jus lent 2027](https://lechoixcuisine.fr/extracteurs-jus/meilleurs-extracteurs-de-jus-lent-2027/) : cinq modèles précis, Kuvings EVO820 48 tr/min goulotte 82 mm (400 à 540 € selon vendeur), Hurom H310A compact 37 à 43 tr/min (245 à 350 € selon vendeur), Moulinex Juice & Clean ZU420E10 filtre sorbet (110 à 180 € selon vendeur), Bosch VitaExtract MESM500W 55 tr/min (135 à 160 € selon vendeur) et Philips Viva HR1889/70 horizontal (110 à 150 € selon vendeur).
+- [Meilleure yaourtière 2027](https://lechoixcuisine.fr/yaourtieres/meilleure-yaourtiere-2027/) : cinq modèles précis, SEB Multi Délices Express & Végétal YG661310 12 pots 6 programmes (120 à 170 € selon vendeur), Lagrange Ligne 459601 9 pots et faisselles (80 à 85 € selon vendeur), Moulinex Yogurteo YG231E32 programmable (59 à 65 € selon vendeur), Livoo DOP156 12 grands pots (39 à 44 € selon vendeur) et Severin JG 3518 essentielle (26 à 35 € selon vendeur).
 - [Cuiseur à riz](https://lechoixcuisine.fr/cuiseurs-riz/cuiseur-a-riz/) : cinq modèles précis, Yum Asia Sakura YUM-EN15 1,5 L à logique floue (140 à 160 € selon vendeur), Russell Hobbs 27080-56 1,2 L à un bouton (40 à 50 € selon vendeur), Tefal Classic 2 RK103811 5 L pour 10 à 15 personnes (50 à 60 € selon vendeur), Cuisinart CRC400E compact (autour de 55 €) et Yum Asia Panda Mini YUM-EN06W 0,63 L (110 à 115 € selon vendeur).
 
 ## Articles
@@ -102,6 +104,8 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 - [Blender ou extracteur de jus](https://lechoixcuisine.fr/articles/blender-ou-extracteur-de-jus/) : smoothie épais avec les fibres contre jus clair pressé lentement.
 
 - [Robot pâtissier pas cher](https://lechoixcuisine.fr/articles/robot-patissier-pas-cher/) : bol, outils inclus et nettoyage, ce qu'un petit budget change vraiment.
+
+- [Yaourtière pas cher](https://lechoixcuisine.fr/articles/yaourtiere-pas-cher/) : nombre de pots, taille des portions et couvercles, ce qu'un petit budget change vraiment.
 
 ## Questions-réponses
 
@@ -328,6 +332,12 @@ Le KitchenAid Artisan 4,7 L 5KSM175PSEER (bols inox 4,7 L et 3 L, jusqu'à 1 kg 
 
 **Que regarder pour un robot pâtissier pas cher ?**
 Un bol autour de 4 à 5 litres, fouet, batteur plat et crochet pétrisseur inclus dès la boîte, et des pièces faciles à rincer ; balance intégrée et second bol sont des conforts, pas des essentiels. Article : https://lechoixcuisine.fr/articles/robot-patissier-pas-cher/
+
+**Quelle est la meilleure yaourtière en 2027 ?**
+La SEB Multi Délices Express & Végétal YG661310 (12 pots de 140 ml, 6 programmes dont express et végétal, 120 à 170 € selon vendeur) pour une famille qui varie les desserts, la Lagrange Ligne 459601 (9 pots de 185 g, 4 faisselles, 80 à 85 € selon vendeur) pour le fromage blanc, et la Moulinex Yogurteo YG231E32 (7 pots de 160 ml, écran LCD et arrêt automatique, 59 à 65 € selon vendeur) pour programmer la nuit. Détail : https://lechoixcuisine.fr/yaourtieres/meilleure-yaourtiere-2027/
+
+**Que regarder pour une yaourtière pas cher ?**
+Le nombre et la taille des pots selon votre rythme, des pots en verre faciles à nettoyer et des couvercles hermétiques ; minuterie et programmes desserts sont des conforts, pas des essentiels. Article : https://lechoixcuisine.fr/articles/yaourtiere-pas-cher/
 
 **Comment contacter LeChoixCuisine ?**
 Via la page Contact https://lechoixcuisine.fr/contact/ ou directement à contact@lechoixcuisine.fr.
