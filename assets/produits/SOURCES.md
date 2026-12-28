@@ -241,3 +241,15 @@ Vérification des caractéristiques : 26 décembre 2026, fiches fabricants/reven
 | Severin JG 3518 | https://sanitconfort.net/electro/product-electro-pdf.php?ref=3518 | https://www.avxperten.dk/images/product/63938/original/0.jpg (visuel fabricant via revendeur, image-search 27 déc. 2026) | severin-jg-3518.webp |
 
 Vérification des caractéristiques : 27 décembre 2026, fiches fabricants/revendeurs ci-dessus. Prix indicatifs relevés le 27 décembre 2026 : SEB YG661310 120 à 170 € (119,99 € Fnac, 169,99 € seb.fr), Lagrange 459601 80 à 85 € (79,99 à 84,99 €), Moulinex YG231E32 59 à 65 € (59 à 64,99 €), Livoo DOP156 39 à 44 € (38,76 à 44 €), Severin JG 3518 26 à 35 € (25,99 à 34,99 € prix conseillé). Fond fond-yaourtiere.webp : pots de yaourt aux fruits rouges, 1280x800 recadré 1200x800, via image-search (goodfon.ru), droits à confirmer via flux affiliés. Droits des images produits à confirmer via flux affiliés.
+
+## Machines sous vide (28 déc. 2026)
+
+| Modèle | Page source | URL image | Fichier local |
+|---|---|---|---|
+| FoodSaver VS3190X | https://www.sousvidecloche.com/fiche/foodsaver-machine-sous-vide-multifonction-vs3190x/ | https://martinique.darty-dom.com/thumbnails/product/333/333237/box/1200/1200/20/333237.jpg (visuel fabricant via revendeur, image-search 28 déc. 2026) | foodsaver-vs3190x.webp |
+| CASO VRH 690 advanced | https://www.machine-sous-vide-alimentaire.fr/produit/caso-machine-sous-vide-vrh-690-advanced/ | https://machinesousvide.eu/wp-content/uploads/2026/08/caso-vrh-690-advanced.jpg (visuel fabricant via revendeur, image-search 28 déc. 2026) | caso-vrh-690-advanced.webp |
+| FoodSaver FFS005X | https://www.machine-sous-vide-alimentaire.fr/produit/foodsaver-machine-sous-vide-ffs005x-avec-cutter-integre/ | https://casaoggidomani.it/wp-content/uploads/2023/11/macchina-sottovuoto-foodsaver-ffs005x.jpg (visuel fabricant via revendeur, image-search 28 déc. 2026) | foodsaver-ffs005x.webp |
+| INKBIRD INK-VS02 | https://eu.inkbird.com/collections/small-appliances/products/vacuum-sealer-ink-vs02 | https://au.inkbird.com/cdn/shop/products/71tVlds8naL._AC_SL1500_705x700.jpg?v=1706243895 (visuel INKBIRD, image-search 28 déc. 2026) | inkbird-ink-vs02.webp |
+| Lava V.100 Premium X | https://www.grube.fr/p/set-haut-de-gamme-machine-de-mise-sous-vide-lava-v100-premium-x-set/532578/ | https://cdn.grube.de/2024/02/08/82-144-01_1_j24.jpg (visuel fabricant via revendeur, image-search 28 déc. 2026) | lava-v100-premium-x.webp |
+
+Vérification des caractéristiques : 28 décembre 2026, fiches fabricants/revendeurs ci-dessus. Prix indicatifs relevés le 28 décembre 2026 : FoodSaver VS3190X 100 à 120 € (99,99 à 118,68 € constatés), CASO VRH 690 advanced 140 à 180 € (139,99 à 179,99 € caso-design.de), FoodSaver FFS005X 90 à 140 € (89,99 à 140,19 €), INKBIRD INK-VS02 70 à 90 € (68,58 à 89,99 €), Lava V.100 Premium X 320 à 390 € (319 à 389 €). Fond fond-machine-sous-vide.webp : machine CASO scellant un sachet de viande en cuisine, 1400x1400 recadré 1400x900, via image-search (caso-design.de), droits à confirmer via flux affiliés. Droits des images produits à confirmer via flux affiliés.
