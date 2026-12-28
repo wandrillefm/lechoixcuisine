@@ -65,7 +65,7 @@ footer.site{background:#1f2821;color:#e9dfcf;padding:4rem 0 2rem;margin-top:2rem
 .foot-logo{font-family:'Didot','Bodoni MT',Georgia,serif;font-size:2.6rem;margin:0 0 3rem}
 .foot{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;border-top:1px solid #465247;padding-top:2rem}
 footer h2{font-family:system-ui,sans-serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
-footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:.5rem}footer a{color:#e9dfcf;text-decoration:none}footer a:hover{color:#fff}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:.5rem}footer li a+a{display:block;margin-top:.5rem}footer a{color:#e9dfcf;text-decoration:none}footer a:hover{color:#fff}
 .legal-note{font-size:.88rem;color:#b9ae9d;border-top:1px solid #465247;margin-top:3rem;padding-top:1.2rem;max-width:none}
 @media(max-width:900px){.shop-card,.shop-card.large{grid-column:span 3}.criteria-list{grid-template-columns:repeat(2,1fr)}.grid.c5{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){body{font-size:17px}.masthead{grid-template-columns:1fr}.mast-note{display:none}.menu-btn{display:block;margin:0 auto}nav.main{display:none;flex-direction:column;align-items:center;gap:1rem;padding-top:1rem}nav.main.open{display:flex}.hero-photo{min-height:auto;padding:55vh 1rem 1rem}.hero-card{margin:0}.section-head{display:block}.shop-card,.shop-card.large{grid-column:span 6}.story-grid,.trust{grid-template-columns:1fr;gap:2rem}.trust{padding:2.5rem 1.5rem}.criteria-list{grid-template-columns:1fr}.criteria-list article{border-right:0;border-bottom:1px solid var(--line);margin:0}.grid.c2,.grid.c3,.grid.c5{grid-template-columns:1fr}.foot{grid-template-columns:1fr}}
