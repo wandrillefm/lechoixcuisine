@@ -72,11 +72,9 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 ## Articles
 
 - [Articles](https://lechoixcuisine.fr/articles/) : émergences d’appareils et choix entre familles, sans prix ni bouton d’achat.
-- [Pourquoi les air fryer sont partout](https://lechoixcuisine.fr/articles/pourquoi-les-air-fryer-sont-partout/) : croustillant sans bain d’huile, rapidité, nettoyage, limites.
 
 - [Machine à café grain ou capsules](https://lechoixcuisine.fr/articles/machine-cafe-grain-ou-capsules/) : goût, coût par tasse, nettoyage, déchets.
 
-- [Pourquoi la raclette revient chaque hiver](https://lechoixcuisine.fr/articles/pourquoi-la-raclette-revient-chaque-hiver/) : fromage fondu, repas participatif, rituel de l’hiver.
 
 - [Raclette ou fondue](https://lechoixcuisine.fr/articles/raclette-ou-fondue/) : poêlons ou caquelon, accompagnements, convives, nettoyage.
 
@@ -94,16 +92,12 @@ LeChoixCuisine ne prétend pas avoir testé les appareils qu'il n'a pas eus entr
 
 - [Air fryer ou four](https://lechoixcuisine.fr/articles/air-fryer-ou-four/) : croustillant rapide et petites fournées contre grandes quantités et pâtisserie, le critère taille des fournées.
 - [Soupe maison, mixeur plongeant ou blender](https://lechoixcuisine.fr/articles/soupe-maison-mixeur-plongeant-ou-blender/) : soupe mixée dans la casserole contre velouté fin au bol, le critère quantité.
-- [Pourquoi le café grain remplace les capsules à la maison](https://lechoixcuisine.fr/articles/pourquoi-le-cafe-grain-remplace-les-capsules/) : goût fraîchement moulu, coût à la tasse, déchets, cappuccino du matin.
 - [Comment choisir son robot de cuisine](https://lechoixcuisine.fr/articles/comment-choisir-son-robot-de-cuisine/) : cuire et mixer, râper, pétrir ou mijoter vite, la famille selon vos repas de semaine.
 - [Robot cuiseur ou multicuiseur](https://lechoixcuisine.fr/articles/robot-cuiseur-ou-multicuiseur/) : mixer et pétrir contre cuisson sous pression guidée, le critère cuisine de semaine.
-- [Rice cooker, pourquoi ça marche](https://lechoixcuisine.fr/articles/rice-cooker-pourquoi-ca-marche/) : le riz qui cuit tout seul et attend au chaud, un bouton ou programmes par type de riz.
 - [Four à pizza électrique à la maison](https://lechoixcuisine.fr/articles/four-a-pizza-electrique-a-la-maison/) : pierre très chaude, petite coque à ranger ou four de comptoir selon la fréquence.
 - [Bouilloire ou casserole, le thé et les infusions en hiver](https://lechoixcuisine.fr/articles/bouilloire-ou-casserole/) : vitesse, température de l'eau et quantité juste pour les tasses d'hiver.
-- [Pâtisserie maison, pourquoi les robots reviennent](https://lechoixcuisine.fr/articles/patisserie-maison-pourquoi-les-robots-reviennent/) : pain, brioche et gâteaux du dimanche, ce que le robot pâtissier change au quotidien.
 - [Pain maison, machine à pain ou robot pâtissier](https://lechoixcuisine.fr/articles/pain-maison-machine-a-pain-ou-robot-patissier/) : pain programmé la veille contre grosses fournées à façonner et cuire au four.
 
-- [Cuisiner pour la famille sans passer la soirée en cuisine](https://lechoixcuisine.fr/articles/cuisiner-pour-la-famille-sans-passer-la-soiree-en-cuisine/) : air fryer double zone, multicuiseur ou mijoteuse, l'appareil qui absorbe l'attente.
 
 - [Blender ou extracteur de jus](https://lechoixcuisine.fr/articles/blender-ou-extracteur-de-jus/) : smoothie épais avec les fibres contre jus clair pressé lentement.
 
@@ -145,7 +139,7 @@ Une capacité adaptée à votre foyer pour étaler les aliments sans les entasse
 L'air fryer pour le croustillant rapide et les fournées de 6 à 11 L sans long préchauffage ; le four pour les grandes quantités, les plats en sauce et la pâtisserie. Article : https://lechoixcuisine.fr/articles/air-fryer-ou-four/
 
 **Pourquoi les air fryer sont-ils partout ?**
-Croustillant sans bain d'huile, cuisson rapide et nettoyage simple expliquent l'engouement, avec des limites sur les grandes quantités. Article : https://lechoixcuisine.fr/articles/pourquoi-les-air-fryer-sont-partout/
+Croustillant sans bain d'huile, cuisson rapide et nettoyage simple expliquent l'engouement, avec des limites sur les grandes quantités. Article : https://lechoixcuisine.fr/articles/air-fryer-ou-four/
 
 ### Machine à café grain
 
@@ -208,7 +202,7 @@ Raclette si chacun veut composer son assiette avec grillades et pommes de terre 
 Le Lagrange Fondue Classic 349013 (70 à 80 € selon vendeur), fabriqué en France, caquelon de 1,5 litre pour huit ; ou le Severin FO 2470 (35 à 50 €), le plus puissant des cinq avec 1 500 W. Détail : https://lechoixcuisine.fr/fondue/appareil-a-fondue-electrique/
 
 **Pourquoi la raclette revient-elle chaque hiver ?**
-Fromage fondu, repas participatif et rituel de saison : article https://lechoixcuisine.fr/articles/pourquoi-la-raclette-revient-chaque-hiver/
+Fromage fondu, repas participatif et rituel de saison : article https://lechoixcuisine.fr/articles/raclette-ou-fondue/
 
 ### Crêpière et gaufrier
 
@@ -287,7 +281,6 @@ Non, actuellement : aucun lien affilié, aucune commission. Les boutons pointent
 
 ## Mesurer la place (si besoin)
 
-- [Hauteur libre sous meubles hauts, hauteur du comptoir et place réelle](https://lechoixcuisine.fr/guides/hauteur-libre-sous-meubles-hauts/) : pour les appareils hauts (air fryer XL, espresso broyeur, robots) quand la place sous les meubles hauts ou sur le plan de travail est juste.
 
 
 ### Café grain
@@ -301,8 +294,6 @@ Un broyeur réglable, un système lait simple à nettoyer si vous buvez des capp
 **Quelle machine à café grain silencieuse pour le matin ?**
 La Philips Série 3300 LatteGo EP3347/90 (360 à 500 € selon vendeur) : broyage SilentBrew certifié Quiet Mark, Philips annonce 40 % de bruit de broyage en moins que ses modèles précédents, lait LatteGo deux pièces sans tuyau. La Melitta CI Touch F630-101 (720 à 800 € selon vendeur) ajoute un double bac à grains. Détail : https://lechoixcuisine.fr/espresso-broyeur/machine-cafe-grain-silencieuse/
 
-**Pourquoi le café grain remplace-t-il les capsules ?**
-Goût du grain moulu à la seconde, coût à la tasse plus bas dès plusieurs cafés par jour, marc compostable au lieu de capsules vides, et cappuccino maison. Article : https://lechoixcuisine.fr/articles/pourquoi-le-cafe-grain-remplace-les-capsules/
 
 **Quel multicuiseur choisir pour une famille ?**
 Le Moulinex Cookeo Touch Wifi CE902800 (6 L, 280 à 300 € selon vendeur) guide chaque recette pas à pas en photos et vidéos sur écran tactile. L'Instant Pot Duo 60 5,7 L (65 à 110 € selon vendeur) est le choix simple sans recettes imposées, avec une cuve en inox. Détail : https://lechoixcuisine.fr/multicuiseurs/multicuiseur/
@@ -332,7 +323,7 @@ La bouilloire électrique chauffe plus vite, s'arrête seule et, à température
 Le Kenwood Titanium Chef Baker KVC85.009SI (bols inox de 5 L et 3,5 L, balance intégrée, 500 à 630 € selon vendeur) pour enchaîner pâte et crème en quantité familiale. Le Bosch Série 6 MUMS6ZS18 (deux bols de 5,5 L dont un plastique avec couvercle, 600 à 620 € selon vendeur) vise les grosses fournées, et le Kenwood Titanium Chef Pâtissier XL KWL90.004SI (610 à 800 € selon vendeur) ajoute un bol chauffant EasyWarm. Détail : https://lechoixcuisine.fr/robots-patissiers/robot-patissier-double-bol/
 
 **Pourquoi les robots pâtissiers reviennent-ils dans les cuisines ?**
-Pain et brioche maison, gâteaux du dimanche et pétrissage sans effort : article https://lechoixcuisine.fr/articles/patisserie-maison-pourquoi-les-robots-reviennent/
+Pain et brioche maison, gâteaux du dimanche et pétrissage sans effort : article https://lechoixcuisine.fr/robots-patissiers/
 
 **Quelle machine à pain maison choisir ?**
 La Moulinex Pain & Délices OW240E30 (20 programmes dont 3 sans gluten et 3 laitiers avec pot à yaourt de 1 L, pains de 500 g à 1 kg, départ différé 15 heures, prix indicatif autour de 95 €) pour le pain du matin et les yaourts maison. La Panasonic SD-YR2550SXE (31 programmes, distributeurs de levure et de graines, pains de 640 g à 1,1 kg, 179 à 245 € selon vendeur) pour un pain plusieurs fois par semaine, et la Moulinex Pain Doré OW210130 (12 programmes, autour de 90 €) pour débuter simplement. Détail : https://lechoixcuisine.fr/machines-pain/machine-a-pain-maison/
@@ -344,7 +335,7 @@ La machine à pain pétrit, fait lever et cuit seule, programmée la veille pour
 Un modèle à deux zones synchronisées : le Ninja DualZone MAX 9,5 L DZ400EU (deux tiroirs de 4,75 L, 140 à 180 € selon vendeur) pour deux plats de taille comparable, le Philips Airfryer Série 3000 double panier 9 L NA350/00 (6 L + 3 L, 120 à 150 € selon vendeur) pour un plat principal et un petit accompagnement, et le Moulinex Easy Fry Dual XXL 11 L EZ942HF0 (6,5 L + 4,5 L, 85 à 200 € selon vendeur) pour les grandes tablées. Détail : https://lechoixcuisine.fr/air-fryers-xl/air-fryer-deux-plats-en-meme-temps/
 
 **Comment cuisiner pour la famille sans passer la soirée en cuisine ?**
-Confier l'attente à un appareil : air fryer double zone pour le plat et l'accompagnement en même temps, multicuiseur ou mijoteuse pour le plat qui mijote sans surveillance. Article : https://lechoixcuisine.fr/articles/cuisiner-pour-la-famille-sans-passer-la-soiree-en-cuisine/
+Confier l'attente à un appareil : air fryer double zone pour le plat et l'accompagnement en même temps, multicuiseur ou mijoteuse pour le plat qui mijote sans surveillance. Article : https://lechoixcuisine.fr/articles/
 
 **Quels sont les meilleurs extracteurs de jus lent en 2027 ?**
 Le Kuvings EVO820 (48 tr/min, goulotte de 82 mm, moteur garanti 10 ans, 400 à 540 € selon vendeur) pour un jus presque quotidien, le Hurom H310A compact (37 à 43 tr/min, chambre de 220 ml, 245 à 350 € selon vendeur) pour un verre le matin, et le Moulinex Juice & Clean ZU420E10 (jusqu'à 80 tr/min, filtre sorbet, 110 à 180 € selon vendeur) pour débuter. Détail : https://lechoixcuisine.fr/extracteurs-jus/meilleurs-extracteurs-de-jus-lent-2027/
