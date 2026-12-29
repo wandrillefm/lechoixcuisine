@@ -10,3 +10,4 @@ Photos réelles, aucune image générée par IA. Licence Pexels, consultées le 
 - `fond-cuiseur.webp` — Clément Proust, https://www.pexels.com/photo/cooking-pot-on-a-gas-stove-20682392/
 - `fond-blender.webp` — Yaroslav Shuraev, https://www.pexels.com/photo/8845082/
 - `fond-extracteur-jus.webp` — verre de jus d'orange et oranges sur table en bois, via image-search 26 déc. 2026 (https://www.spectroscopyonline.com/view/molecular-spectroscopy-workbench-2017-collection-0), droits à confirmer via flux affiliés.
+- `fond-deshydrateur.webp` — bocal de pommes séchées maison, via image-search 29 déc. 2026 (https://www.snapdragonlife.com/news/blog/making-dried-apple-rings-with-a-dehydrator/), droits à confirmer via flux affiliés.
