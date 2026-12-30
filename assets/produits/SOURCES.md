@@ -259,3 +259,8 @@ Vérification des caractéristiques : 28 décembre 2026, fiches fabricants/reven
 | BioChef Arizona Sol 6 plateaux | https://www.desencas.fr/produit/vitality4life-biochef-arizona-sol-deshydrateur-alimentaire-6-plateaux.md | https://www.biomag-nature-vitalite.com/wp-content/uploads/2024/03/deshydrateur-biochef-arizona-sol-6-plateaux-noir.webp (visuel fabricant via revendeur, image-search 29 déc. 2026) | biochef-arizona-sol-6.webp |
 | H.Koenig DSY700 | https://eng.hkoenig.com/s/44854_304587_food-dehydrator | media.carrefour.fr visuel H.Koenig via revendeur, image-search 29 déc. 2026 | hkoenig-dsy700.webp |
 | Lagrange Nutris 499002 | https://lagrange.fr/en/food-dehydrator/416-dehydrator.html | https://lagrange.fr/img/modules/dwfproductextrafields/6728a87487aa4_499002.png (visuel fabricant, image-search 29 déc. 2026) | lagrange-nutris-499002.webp |
+- moulinex-subito-ls5s08e0.webp : photo Moulinex Subito LS5S08E0 via revendeur — droits à confirmer avant affiliation.
+- tefal-includeo-tt533811.webp : photo Tefal Includeo TT533811 via revendeur — droits à confirmer avant affiliation.
+- severin-at-2509.webp : photo Severin AT 2509 via revendeur — droits à confirmer avant affiliation.
+- philips-hd2581-90.webp : photo Philips Daily Collection HD2581/90 via revendeur — droits à confirmer avant affiliation.
+- smeg-tsf01.webp : photo Smeg TSF01 via revendeur — droits à confirmer avant affiliation.
