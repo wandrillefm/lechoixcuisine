@@ -264,3 +264,10 @@ Vérification des caractéristiques : 28 décembre 2026, fiches fabricants/reven
 - severin-at-2509.webp : photo Severin AT 2509 via revendeur — droits à confirmer avant affiliation.
 - philips-hd2581-90.webp : photo Philips Daily Collection HD2581/90 via revendeur — droits à confirmer avant affiliation.
 - smeg-tsf01.webp : photo Smeg TSF01 via revendeur — droits à confirmer avant affiliation.
+
+- moulinex-easy-fry-compact-ez145820.webp : photo Moulinex Easy Fry Compact EZ145820 via revendeur (image-search 31 déc. 2026) — droits à confirmer avant affiliation.
+- cosori-mini-2l-caf-li211.webp : photo Cosori Mini CAF-LI211 via revendeur (image-search 31 déc. 2026) — droits à confirmer avant affiliation.
+- philips-airfryer-2000-na210-00.webp : photo Philips NA210/00 via revendeur (image-search 31 déc. 2026) — droits à confirmer avant affiliation.
+- tefal-easy-fry-compact-ey101815.webp : photo Tefal EY101815 via revendeur (image-search 31 déc. 2026) — droits à confirmer avant affiliation.
+- philips-airfryer-2000-na220-00.webp : photo Philips NA220/00 via revendeur (image-search 31 déc. 2026) — droits à confirmer avant affiliation.
+Prix indicatifs relevés le 31 décembre 2026 : Moulinex EZ145820 50 à 90 €, Cosori CAF-LI211 50 à 60 €, Philips NA210/00 80 à 90 €, Tefal EY101815 50 à 80 €, Philips NA220/00 85 à 100 €.
